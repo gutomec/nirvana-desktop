@@ -1,6 +1,13 @@
 # Nirvana Desktop
 
-The desktop workspace for Nirvana-OS. This repository holds its releases: each version's installers for macOS, Windows and Linux are under [Releases](https://github.com/gutomec/nirvana-desktop/releases), the newest at the top. Earlier versions stay there to download.
+The desktop workspace for the [Nirvana-OS engine](https://github.com/gutomec/nirvana-os-engine). The engine does the work, with your businesses, squads and mind-clones; the app is where you talk a request through, start the work and follow it to its delivery.
+
+This repository holds the app's releases: each version's installers for macOS, Windows and Linux are under [Releases](https://github.com/gutomec/nirvana-desktop/releases), the newest at the top. Earlier versions stay there to download.
+
+## What it needs
+
+- **The Nirvana-OS engine, 0.19.10 or later.** When it is missing, the app offers to install it on first launch, with the engine's official installer and without administrator rights. To install it yourself, run `curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash` on macOS or Linux, or `irm https://gutomec.github.io/nirvana-os-engine/install.ps1 | iex` in PowerShell on Windows. The [illustrated guide](https://gutomec.github.io/nirvana-os-engine/install.html) (in Portuguese) shows each step.
+- **An AI runtime, installed and signed in**, such as Claude Code, Codex or Antigravity. The app finds it on your computer and works with your own account; it never reads your passwords or tokens.
 
 ## Download
 
@@ -25,11 +32,18 @@ The `.zip`, `.blockmap` and `latest*.yml` files are what the app downloads to up
 - **Windows.** The installer is not signed yet. When Windows says it protected your PC, press **More info**, then **Run anyway**.
 - **Linux.** Make the file executable with `chmod +x Nirvana-Desktop-*.AppImage`, then open it.
 
-The app works with the Nirvana-OS engine. Its help, behind the **?** button, shows how to install it and get started.
+The app's help, behind the **?** button, explains the rest.
 
 ## Em português
 
-Este repositório guarda as versões do Nirvana Desktop, o espaço de trabalho do Nirvana-OS no computador. Os instaladores de cada versão para macOS, Windows e Linux ficam em [Releases](https://github.com/gutomec/nirvana-desktop/releases), a mais nova no topo, e as anteriores continuam lá.
+O Nirvana Desktop é o espaço de trabalho do [engine do Nirvana-OS](https://github.com/gutomec/nirvana-os-engine) no computador. O engine faz o trabalho, com as suas empresas, squads e mind-clones; o app é onde você conversa sobre o pedido, começa o trabalho e o acompanha até a entrega.
+
+Este repositório guarda as versões do app. Os instaladores de cada versão para macOS, Windows e Linux ficam em [Releases](https://github.com/gutomec/nirvana-desktop/releases), a mais nova no topo, e as anteriores continuam lá.
+
+O que ele precisa:
+
+- **O engine do Nirvana-OS, versão 0.19.10 ou mais nova.** Se ele não estiver instalado, o app oferece instalar na primeira abertura, com o instalador oficial do engine e sem direitos de administrador. Para instalar você mesmo, rode `curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash` no macOS ou no Linux, ou `irm https://gutomec.github.io/nirvana-os-engine/install.ps1 | iex` no PowerShell do Windows. O [guia ilustrado](https://gutomec.github.io/nirvana-os-engine/install.html) mostra cada passo.
+- **Um runtime de IA instalado e conectado**, como o Claude Code, o Codex ou o Antigravity. O app o encontra no computador e trabalha com a sua própria conta; ele nunca lê as suas senhas nem os seus tokens.
 
 | Sistema | Arquivo |
 | --- | --- |
@@ -48,4 +62,4 @@ Na primeira abertura:
 - **Windows.** O instalador ainda não é assinado. Quando o Windows disser que protegeu o computador, clique em **Mais informações** e depois em **Executar assim mesmo**.
 - **Linux.** Torne o arquivo executável com `chmod +x Nirvana-Desktop-*.AppImage` e abra.
 
-O app funciona com o engine do Nirvana-OS. A ajuda dele, no botão **?**, mostra como instalar e começar.
+A ajuda do app, no botão **?**, explica o resto.
