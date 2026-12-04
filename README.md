@@ -1,5 +1,7 @@
 # Nirvana Desktop
 
+**[See what it does, and download it](https://gutomec.github.io/nirvana-desktop/)**
+
 The desktop workspace for the [Nirvana-OS engine](https://github.com/gutomec/nirvana-os-engine). The engine does the work, with your businesses, squads and mind-clones; the app is where you talk a request through, start the work and follow it to its delivery.
 
 This repository holds the app's releases: each version's installers for macOS, Windows and Linux are under [Releases](https://github.com/gutomec/nirvana-desktop/releases), the newest at the top. Earlier versions stay there to download.
@@ -35,6 +37,8 @@ The `.zip`, `.blockmap` and `latest*.yml` files are what the app downloads to up
 The app's help, behind the **?** button, explains the rest.
 
 ## Em português
+
+**[Veja o que ele faz e baixe](https://gutomec.github.io/nirvana-desktop/pt-br/)**
 
 O Nirvana Desktop é o espaço de trabalho do [engine do Nirvana-OS](https://github.com/gutomec/nirvana-os-engine) no computador. O engine faz o trabalho, com as suas empresas, squads e mind-clones; o app é onde você conversa sobre o pedido, começa o trabalho e o acompanha até a entrega.
 
