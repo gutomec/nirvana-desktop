@@ -32,7 +32,7 @@ The `.zip`, `.blockmap` and `latest*.yml` files are what the app downloads to up
 
   The **Open Anyway** button shows for about an hour after the warning; if it is gone, open the app once more. Each new `.dmg` asks again.
 - **Windows.** The installer is not signed yet. When Windows says it protected your PC, press **More info**, then **Run anyway**.
-- **Linux.** Make the file executable with `chmod +x Nirvana-Desktop-*.AppImage`, then open it.
+- **Linux.** Make the file executable with `chmod +x Nirvana*.AppImage`, then open it.
 
 The app's help, behind the **?** button, explains the rest.
 
@@ -64,6 +64,6 @@ Na primeira abertura:
 
   O botão **Abrir Mesmo Assim** aparece por cerca de uma hora depois do aviso; se tiver sumido, abra o app mais uma vez. Cada `.dmg` novo pede de novo.
 - **Windows.** O instalador ainda não é assinado. Quando o Windows disser que protegeu o computador, clique em **Mais informações** e depois em **Executar assim mesmo**.
-- **Linux.** Torne o arquivo executável com `chmod +x Nirvana-Desktop-*.AppImage` e abra.
+- **Linux.** Torne o arquivo executável com `chmod +x Nirvana*.AppImage` e abra.
 
 A ajuda do app, no botão **?**, explica o resto.
