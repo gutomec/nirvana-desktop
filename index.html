@@ -38,110 +38,123 @@
   </nav>
   <a class="lang" href="pt-br/" hreflang="pt-BR" lang="pt-BR" title="Ler em português">Português</a>
   <a class="btn btn-small" href="#download">Download</a>
+  <span class="progress" aria-hidden="true"></span>
 </header>
 
 <main id="main">
 <section class="hero band">
   <div class="hero-top">
-    <h1>Your work, talked through and then done</h1>
+    <h1 aria-label="Your work, talked through and then done"><span aria-hidden="true"><span class="w"><span style="--i:0">Your</span></span> <span class="w"><span style="--i:1">work,</span></span> <span class="w"><span style="--i:2">talked</span></span> <span class="w"><span style="--i:3">through</span></span> <span class="w"><span style="--i:4">and</span></span> <span class="w"><span style="--i:5">then</span></span> <span class="w"><span style="--i:6">done</span></span></span></h1>
     <div class="hero-side">
       <p class="lead">Nirvana Desktop puts your businesses, squads and bots one conversation away. You agree on what you need, Nirvana does the work in the background, and you watch every step.</p>
       <div class="get">
-        <a class="btn" id="get" href="#download">Download</a>
+        <a class="btn magnet" id="get" href="#download">Download</a>
         <a class="get-others" href="#download">Windows and Linux</a>
       </div>
       <p class="get-meta" id="get-meta">Version <span class="v">0.1.3</span> for macOS, Windows and Linux.</p>
       <p class="get-intel" id="get-intel" hidden>This Mac seems to have an Intel processor. The app needs Apple silicon (M1 or later) for now.</p>
     </div>
   </div>
-  <figure class="window">
+  <figure class="window" id="window">
     <img class="mascot" src="assets/mascot.webp" width="440" height="379" alt="">
     <div class="frame">
       <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
       <img src="assets/screens/run-question.webp" width="2560" height="1600" alt="Nirvana Desktop with a conversation about closing the month on the left and, on the right, the work it started: the ledger squad asks which tone the summary should use, with 14 minutes left to answer." fetchpriority="high">
+      <span class="sheen" aria-hidden="true"></span>
+    </div>
+    <div class="events" aria-hidden="true">
+      <p class="events-head"><span class="events-title">Close the month of November.</span><span class="chip chip-green" id="events-state">delivered</span></p>
+      <ol class="events-list" id="events"><li><time>16:04:36</time><span class="chip chip-green">Done</span><span class="what">the gate passed</span></li><li><time>16:04:35</time><span class="chip chip-violet">Quality gate</span></li><li><time>16:04:35</time><span class="chip chip-violet">Checking the work</span></li><li><time>16:04:31</time><span class="chip chip-amber">Waiting for you</span><span class="what">Which tone should the close summary use?</span></li></ol>
     </div>
   </figure>
 </section>
 
 <section class="how band" id="how">
-  <div class="head">
+  <div class="head" data-reveal>
     <h2>Talking is separate from working</h2>
     <p>The conversation is light and fast, and it never starts work on its own. The work runs in the background with a whole team, and it starts only when you press the button.</p>
   </div>
-  <ol class="steps">
-    <li class="step"><div class="step-text"><h3>Talk it through</h3><p>Describe what you need. Your chief of staff asks what is missing, on the AI program and the model you choose.</p></div><div class="shot crop" style="--x:0.194;--y:0.225;--w:0.418;--h:0.5;aspect-ratio:1.3376"><img src="assets/screens/conversation.webp" width="2560" height="1600" alt="The chief of staff asks two questions about the month&#39;s summary, then says the ledger squad can do it." loading="lazy" decoding="async"></div></li>
-    <li class="step"><div class="step-text"><h3>Read the brief, then start</h3><p>The conversation becomes a short brief you can edit. Choose who does it, where it runs and what it may spend. Nothing happens before this click.</p></div><div class="shot"><img src="assets/screens/start-work.webp" width="1344" height="1008" alt="The Start the work dialog: the brief, the squad that does it, the runtime, a spending limit and restricted mode." loading="lazy" decoding="async"></div></li>
-    <li class="step"><div class="step-text"><h3>Answer when it asks</h3><p>Watch each step and who is at work. When a decision is yours, the work asks you, with a default if you are busy, here or on your phone.</p></div><div class="shot crop" style="--x:0.632;--y:0.5;--w:0.36;--h:0.3;aspect-ratio:1.9200"><img src="assets/screens/run-question.webp" width="2560" height="1600" alt="The Runs panel: the run waits for an answer, and the ledger squad asks which tone the summary should use." loading="lazy" decoding="async"></div></li>
-    <li class="step"><div class="step-text"><h3>Open the result</h3><p>The files land in your project folder, checked against the brief, with what the work cost and every step it took.</p></div><div class="shot"><img src="assets/screens/run-delivered.webp" width="926" height="858" alt="A delivered run: five stations passed, the answer given, the quality gate passed and one file delivered, for two cents." loading="lazy" decoding="async"></div></li>
-  </ol>
+  <div class="steps-wrap">
+    <span class="track" aria-hidden="true"><span class="track-fill"></span></span>
+    <ol class="steps">
+      <li class="step"><div class="step-text" data-reveal><h3>Talk it through</h3><p>Describe what you need. Your chief of staff asks what is missing, on the AI program and the model you choose.</p></div><div class="shot crop" data-reveal style="--x:0.194;--y:0.225;--w:0.418;--h:0.5;--d:1;aspect-ratio:1.3376"><img src="assets/screens/conversation.webp" width="2560" height="1600" alt="The chief of staff asks two questions about the month&#39;s summary, then says the ledger squad can do it." loading="lazy" decoding="async"></div></li>
+      <li class="step"><div class="step-text" data-reveal><h3>Read the brief, then start</h3><p>The conversation becomes a short brief you can edit. Choose who does it, where it runs and what it may spend. Nothing happens before this click.</p></div><div class="shot" data-reveal style="--d:1"><img src="assets/screens/start-work.webp" width="1344" height="1008" alt="The Start the work dialog: the brief, the squad that does it, the runtime, a spending limit and restricted mode." loading="lazy" decoding="async"></div></li>
+      <li class="step"><div class="step-text" data-reveal><h3>Answer when it asks</h3><p>Watch each step and who is at work. When a decision is yours, the work asks you, with a default if you are busy, here or on your phone.</p></div><div class="shot crop" data-reveal style="--x:0.632;--y:0.5;--w:0.36;--h:0.3;--d:1;aspect-ratio:1.9200"><img src="assets/screens/run-question.webp" width="2560" height="1600" alt="The Runs panel: the run waits for an answer, and the ledger squad asks which tone the summary should use." loading="lazy" decoding="async"></div></li>
+      <li class="step"><div class="step-text" data-reveal><h3>Open the result</h3><p>The files land in your project folder, checked against the brief, with what the work cost and every step it took.</p></div><div class="shot" data-reveal style="--d:1"><img src="assets/screens/run-delivered.webp" width="926" height="858" alt="A delivered run: five stations passed, the answer given, the quality gate passed and one file delivered, for two cents." loading="lazy" decoding="async"></div></li>
+    </ol>
+  </div>
 </section>
 
 <section class="route-band band" aria-labelledby="route-h">
-  <div class="head">
+  <div class="head" data-reveal>
     <h2 id="route-h">After you press Start, every run takes the same route</h2>
     <p>Each step is recorded. The Runs panel shows them as they happen, and the record stays with the project.</p>
   </div>
-  <div class="route">
+  <div class="route" id="route">
     <div class="loop" aria-hidden="true"><span>Revision, when the gate finds it short</span></div>
     <span class="token" aria-hidden="true"></span>
     <ol class="stations">
-      <li><h3>Brief</h3><p>Your brief, as you approved it, goes to the engine with the answers you gave.</p></li>
-      <li><h3>Work</h3><p>The business or squad that fits does it on your runtime: researching, writing, building.</p></li>
-      <li><h3>Check</h3><p>The engine checks what was made: files that open, no secrets leaked, the brief met.</p></li>
-      <li><h3>Gate</h3><p>The quality gate judges the deliverables against the brief.</p></li>
-      <li><h3>Delivery</h3><p>The files land in the project's outputs folder, with a summary of the work.</p></li>
+      <li style="--i:0;--at:0.3s"><i class="ping" aria-hidden="true"></i><h3>Brief</h3><p>Your brief, as you approved it, goes to the engine with the answers you gave.</p></li>
+      <li style="--i:1;--at:1.9s"><i class="ping" aria-hidden="true"></i><h3>Work</h3><p>The business or squad that fits does it on your runtime: researching, writing, building.</p></li>
+      <li style="--i:2;--at:3.7s"><i class="ping" aria-hidden="true"></i><h3>Check</h3><p>The engine checks what was made: files that open, no secrets leaked, the brief met.</p></li>
+      <li style="--i:3;--at:5.5s"><i class="ping" aria-hidden="true"></i><h3>Gate</h3><p>The quality gate judges the deliverables against the brief.</p></li>
+      <li style="--i:4;--at:7.3s"><i class="ping" aria-hidden="true"></i><h3>Delivery</h3><p>The files land in the project's outputs folder, with a summary of the work.</p></li>
     </ol>
     <p class="loop-note">Revision, when the gate finds it short.</p>
   </div>
 </section>
 
 <section class="features band" id="features">
-  <div class="head">
+  <div class="head" data-reveal>
     <h2>Everything the work needs, on your computer</h2>
     <p>One window for the conversation, your teams, your files and the runs, laid out the way you work.</p>
   </div>
-  <article class="panel wide">
+  <article class="panel wide glow" data-reveal>
     <div class="panel-text">
       <h3>It can use your computer, with your OK</h3>
       <p>Turn on Computer and your chief of staff runs commands and changes files in your project. On a Mac it also looks at the screen and uses the mouse and keyboard in your apps. Each action that changes something waits for you: allow it once, for the rest of the conversation, or not at all.</p>
       <ul class="ticks"><li>Nirvana Desktop's own window and the system's prompts, for passwords and permissions, are off limits.</li><li>Editing or deleting a message also undoes what its commands changed in the project.</li></ul>
     </div>
-    <div class="shot crop" style="--x:0.194;--y:0.14;--w:0.428;--h:0.35;aspect-ratio:1.9566"><img src="assets/screens/computer-ask.webp" width="2560" height="1600" alt="The chief of staff wants to run the tests and waits for an OK: Allow once, Always allow bun or Deny." loading="lazy" decoding="async"></div>
+    <div class="shot crop" data-reveal style="--x:0.194;--y:0.14;--w:0.428;--h:0.35;--d:1;aspect-ratio:1.9566"><img src="assets/screens/computer-ask.webp" width="2560" height="1600" alt="The chief of staff wants to run the tests and waits for an OK: Allow once, Always allow bun or Deny." loading="lazy" decoding="async"></div>
   </article>
   <div class="pair">
-    <article class="panel">
-      <div class="shot crop" style="--x:0.26;--y:0.13;--w:0.36;--h:0.405;aspect-ratio:1.4222"><img src="assets/screens/library.webp" width="2560" height="1600" alt="A business in the library, with its org chart: a CEO, a writer and a designer." loading="lazy" decoding="async"></div>
+    <article class="panel glow" data-reveal>
+      <div class="shot crop" data-reveal style="--x:0.26;--y:0.13;--w:0.36;--h:0.405;--d:0;aspect-ratio:1.4222"><img src="assets/screens/library.webp" width="2560" height="1600" alt="A business in the library, with its org chart: a CEO, a writer and a designer." loading="lazy" decoding="async"></div>
       <div class="panel-text"><h3>Your teams do the work, not one chatbot</h3><p>Nirvana works with your library: businesses, organizations with roles; squads, teams with a process; and mind-clones, ways of thinking. Let Nirvana choose, or pick the one for each request.</p></div>
     </article>
-    <article class="panel">
-      <div class="shot crop" style="--x:0.194;--y:0.14;--w:0.428;--h:0.4815;aspect-ratio:1.4222"><img src="assets/screens/bot-chat.webp" width="2560" height="1600" alt="A conversation with Poster Studio, a bot that lists the three sizes it makes." loading="lazy" decoding="async"></div>
+    <article class="panel glow" data-reveal style="--d:1">
+      <div class="shot crop" data-reveal style="--x:0.194;--y:0.14;--w:0.428;--h:0.4815;--d:0;aspect-ratio:1.4222"><img src="assets/screens/bot-chat.webp" width="2560" height="1600" alt="A conversation with Poster Studio, a bot that lists the three sizes it makes." loading="lazy" decoding="async"></div>
       <div class="panel-text"><h3>Bots of your own</h3><p>Give a bot a name, a role and the model it runs on. Talk with it directly, or hand it part of the work and watch it inside the conversation. Anything a bot wants to start waits for your OK.</p></div>
     </article>
   </div>
   <ul class="more">
-    <li><h3>Answer from your phone</h3><p>Pair a Telegram bot of your own and every question your runs ask arrives with a button for each option. Only you can talk to it.</p></li>
-    <li><h3>A browser of its own</h3><p>For you and for the AI, while you watch each click. Its cookies stay apart from your usual browser, and it never downloads a file.</p></li>
-    <li><h3>Files, terminals, panels</h3><p>An editor and terminals beside the conversation. Drag any panel anywhere, and press ⌘K, or Ctrl K, to go to a run, a file or a squad.</p></li>
-    <li><h3>Models, with their rankings</h3><p>Wherever you pick a model, its place on LMArena's public leaderboards sits beside it, so you can compare before you choose.</p></li>
+    <li data-reveal><h3>Answer from your phone</h3><p>Pair a Telegram bot of your own and every question your runs ask arrives with a button for each option. Only you can talk to it.</p></li>
+    <li data-reveal style="--d:1"><h3>A browser of its own</h3><p>For you and for the AI, while you watch each click. Its cookies stay apart from your usual browser, and it never downloads a file.</p></li>
+    <li data-reveal style="--d:2"><h3>Files, terminals, panels</h3><p>An editor and terminals beside the conversation. Drag any panel anywhere, and press ⌘K, or Ctrl K, to go to a run, a file or a squad.</p></li>
+    <li data-reveal style="--d:3"><h3>Models, with their rankings</h3><p>Wherever you pick a model, its place on LMArena's public leaderboards sits beside it, so you can compare before you choose.</p></li>
   </ul>
 </section>
 
 <section class="runtimes band" aria-labelledby="runtimes-h">
-  <div class="runtimes-text">
+  <div class="runtimes-text" data-reveal>
     <h2 id="runtimes-h">It works with the AI you already pay for</h2>
     <p>Nirvana Desktop has no models of its own and never asks for an API key. It uses the AI programs on your computer, signed in with your own account, so the work counts against the plan you already have. It looks for these:</p>
   </div>
+  <p class="runtimes-note" data-reveal style="--d:1">Claude Code and Codex do everything the app offers. You choose the runtime for each conversation, each bot and each run; Nirvana never switches it for you.</p>
   <ul class="names"><li>Claude Code</li><li>Codex</li><li>Antigravity CLI</li><li>Gemini CLI</li><li>Hermes Agent</li><li>Grok Build</li><li>Kimi Code</li><li>OpenCode</li><li>Qwen Code</li><li>Pi</li></ul>
-  <p class="runtimes-note">Claude Code and Codex do everything the app offers. You choose the runtime for each conversation, each bot and each run; Nirvana never switches it for you.</p>
+  <div class="marquee" aria-hidden="true">
+    <div class="row"><div class="track-x"><span>Claude Code</span><span>Codex</span><span>Antigravity CLI</span><span>Gemini CLI</span><span>Hermes Agent</span><span>Claude Code</span><span>Codex</span><span>Antigravity CLI</span><span>Gemini CLI</span><span>Hermes Agent</span></div></div>
+    <div class="row row-back"><div class="track-x"><span>Grok Build</span><span>Kimi Code</span><span>OpenCode</span><span>Qwen Code</span><span>Pi</span><span>Grok Build</span><span>Kimi Code</span><span>OpenCode</span><span>Qwen Code</span><span>Pi</span></div></div>
+  </div>
 </section>
 
 <section class="privacy band" id="privacy">
-  <div class="privacy-text">
+  <div class="privacy-text" data-reveal>
     <h2>Your work stays on your computer</h2>
     <p>Your conversations, projects and files stay in folders on your computer. The app keeps a copy of what a conversation changes, so you can undo it, for 30 days.</p>
     <dl class="nos"><div><dt>No account</dt><dd>Nothing to sign up for, and no server of its own.</dd></div><div><dt>No analytics</dt><dd>The app does not count, track or report what you do.</dd></div><div><dt>Never your tokens</dt><dd>Sign-in happens in your runtime's own program. The app never reads its password or token.</dd></div></dl>
   </div>
-  <div class="privacy-table">
+  <div class="privacy-table" data-reveal style="--d:1">
     <div class="scroll">
       <table class="stack">
         <caption>Every time the app itself reaches the network</caption>
@@ -160,41 +173,53 @@
 </section>
 
 <section class="engine band" aria-labelledby="engine-h">
-  <div class="engine-text">
+  <div class="head" data-reveal>
     <h2 id="engine-h">Built on the Nirvana-OS engine</h2>
-    <p>The engine does the work: it routes the request, runs the team, checks the result and delivers the files. It is free and works on its own from a terminal with the <code>nrv</code> command, and work started there shows up in the app's Runs panel too.</p>
-    <p><a class="arrow" href="https://github.com/gutomec/nirvana-os-engine">The engine on GitHub</a></p>
+    <div class="head-side">
+      <p>The engine does the work: it routes the request, runs the team, checks the result and delivers the files. It is free and works on its own from a terminal with the <code>nrv</code> command, and work started there shows up in the app's Runs panel too.</p>
+      <p><a class="arrow" href="https://github.com/gutomec/nirvana-os-engine">The engine on GitHub</a></p>
+    </div>
   </div>
-  <div class="engine-needs">
-    <h3>What you need</h3>
-    <ol class="needs"><li>A Mac with Apple silicon, a Windows 10 or 11 PC, or a Linux computer.</li><li>An AI program, signed in. Claude Code or Codex does everything the app offers.</li><li>The Nirvana-OS engine, 0.19.10 or later. When it is missing, the app installs it on first launch, without administrator rights.</li></ol>
-    <h3>To install the engine yourself</h3>
-    <p class="cmd-label">macOS and Linux</p>
-    <pre><code>curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash</code></pre>
-    <p class="cmd-label">Windows, in PowerShell</p>
-    <pre><code>irm https://gutomec.github.io/nirvana-os-engine/install.ps1 | iex</code></pre>
+  <figure class="core" id="core" role="img" aria-label="What goes into the engine and what comes out: your brief, your answers, your library and your runtime go in; files, a summary of the work and what the gate found come out.">
+    <canvas class="core-canvas" aria-hidden="true"></canvas>
+    <ul class="core-in" aria-hidden="true"><li style="--c:#b3a9ff">The brief you approved</li><li style="--c:#5ee7df">Your answers</li><li style="--c:#f5b74f">Your businesses and squads</li><li style="--c:#ff5b50">Your runtime and model</li></ul>
+    <div class="core-ring" aria-hidden="true"><span>Nirvana-OS</span></div>
+    <ul class="core-out" aria-hidden="true"><li style="--c:#3ddc97">Files in outputs/</li><li style="--c:#5ee7df">A summary of the work</li><li style="--c:#b3a9ff">What the gate found</li></ul>
+  </figure>
+  <div class="engine-needs" data-reveal>
+    <div>
+      <h3>What you need</h3>
+      <ol class="needs"><li>A Mac with Apple silicon, a Windows 10 or 11 PC, or a Linux computer.</li><li>An AI program, signed in. Claude Code or Codex does everything the app offers.</li><li>The Nirvana-OS engine, 0.19.10 or later. When it is missing, the app installs it on first launch, without administrator rights.</li></ol>
+    </div>
+    <div class="install">
+      <h3>To install the engine yourself</h3>
+      <p class="cmd-label">macOS and Linux</p>
+      <pre><code>curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash</code></pre>
+      <p class="cmd-label">Windows, in PowerShell</p>
+      <pre><code>irm https://gutomec.github.io/nirvana-os-engine/install.ps1 | iex</code></pre>
+    </div>
   </div>
 </section>
 
 <section class="download band" id="download">
-  <div class="head">
+  <div class="head" data-reveal>
     <h2>Download Nirvana Desktop</h2>
     <p id="dl-intro">Version <span class="v">0.1.3</span>. The installers are not signed yet, so the first launch asks for one more click than usual.</p>
   </div>
   <div class="oses">
-<article class="os" id="get-mac">
+<article class="os" id="get-mac" data-reveal>
   <h3>macOS</h3>
   <p class="os-sub">For Macs with Apple silicon (M1 or later).</p>
   <a class="btn btn-line" data-dl="mac" href="https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3-arm64.dmg">Download the .dmg, 122 MB</a>
   <ol class="first"><li>Drag Nirvana Desktop to Applications and open it. When macOS says it was not opened, press <b>Done</b>.</li><li>In System Settings, Privacy &amp; Security, press <b>Open Anyway</b> next to “Nirvana Desktop was blocked” and confirm.</li><li>Open the app again and press <b>Open Anyway</b>. From then on it opens as usual.</li></ol>
 </article>
-<article class="os" id="get-win">
+<article class="os" id="get-win" data-reveal style="--d:1">
   <h3>Windows</h3>
   <p class="os-sub">For Windows 10 and 11, 64-bit.</p>
   <a class="btn btn-line" data-dl="win" href="https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-Setup-0.1.3.exe">Download the .exe, 121 MB</a>
   <ol class="first"><li>Run the installer.</li><li>When Windows says it protected your PC, press <b>More info</b>, then <b>Run anyway</b>.</li></ol>
 </article>
-<article class="os" id="get-linux">
+<article class="os" id="get-linux" data-reveal style="--d:2">
   <h3>Linux</h3>
   <p class="os-sub">An AppImage for x64.</p>
   <a class="btn btn-line" data-dl="linux" href="https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3.AppImage">Download the .AppImage, 126 MB</a>
@@ -205,11 +230,21 @@
 </section>
 
 <section class="closing band" aria-labelledby="closing-h">
-  <img class="closing-mascot" src="assets/mascot.webp" width="440" height="379" alt="" loading="lazy">
-  <div>
+  <div class="closing-art" id="closing-art" aria-hidden="true">
+    <span class="bubble" style="--x:8%;--s:18px;--d:0s;--t:7s"></span>
+    <span class="bubble" style="--x:22%;--s:10px;--d:2.4s;--t:9s"></span>
+    <span class="bubble" style="--x:78%;--s:14px;--d:1.1s;--t:8s"></span>
+    <span class="bubble" style="--x:88%;--s:9px;--d:3.6s;--t:10s"></span>
+    <span class="bubble" style="--x:14%;--s:8px;--d:5.2s;--t:8.5s"></span>
+    <span class="bubble" style="--x:66%;--s:12px;--d:4.4s;--t:9.5s"></span>
+    <span class="bubble" style="--x:40%;--s:7px;--d:6.1s;--t:7.5s"></span>
+    <span class="bubble" style="--x:94%;--s:16px;--d:6.8s;--t:11s"></span>
+    <img class="closing-mascot" src="assets/mascot.webp" width="440" height="379" alt="" loading="lazy">
+  </div>
+  <div data-reveal>
     <h2 id="closing-h">Talk it through. Then watch it get done.</h2>
     <p>Free to download for macOS, Windows and Linux.</p>
-    <a class="btn" id="get-again" href="#download">Download</a>
+    <a class="btn magnet" id="get-again" href="#download">Download</a>
   </div>
 </section>
 </main>
@@ -227,7 +262,8 @@
   <p class="small">Nirvana Desktop™ and Nirvana-OS™ are trademarks of Luiz Gustavo Vieira Rodrigues. © 2026.</p>
   <p class="small">This page has no analytics and sets no cookies. It asks GitHub for the newest version, as the app does.</p>
 </footer>
-<script type="application/json" id="release">{"release":{"version":"0.1.3","page":"https://github.com/gutomec/nirvana-desktop/releases/tag/v0.1.3","mac":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3-arm64.dmg","size":127990728,"name":"Nirvana-Desktop-0.1.3-arm64.dmg"},"win":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-Setup-0.1.3.exe","size":127028136,"name":"Nirvana-Desktop-Setup-0.1.3.exe"},"linux":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3.AppImage","size":132485752,"name":"Nirvana-Desktop-0.1.3.AppImage"}},"text":{"mac":"Download for macOS","win":"Download for Windows","linux":"Download for Linux","any":"Download","metaMac":"Version {version} for Macs with Apple silicon, {size}.","metaWin":"Version {version} for Windows 10 and 11, {size}.","metaLinux":"Version {version} as an AppImage for x64, {size}.","metaAny":"Version {version} for macOS, Windows and Linux.","intel":"This Mac seems to have an Intel processor. The app needs Apple silicon (M1 or later) for now.","button":"Download the {ext}, {size}"}}</script>
+<button class="pause" id="pause" type="button" data-play="Play motion" data-pause="Pause motion"><span>Pause motion</span></button>
+<script type="application/json" id="release">{"release":{"version":"0.1.3","page":"https://github.com/gutomec/nirvana-desktop/releases/tag/v0.1.3","mac":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3-arm64.dmg","size":127990728,"name":"Nirvana-Desktop-0.1.3-arm64.dmg"},"win":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-Setup-0.1.3.exe","size":127028136,"name":"Nirvana-Desktop-Setup-0.1.3.exe"},"linux":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3.AppImage","size":132485752,"name":"Nirvana-Desktop-0.1.3.AppImage"}},"events":[["16:04:31","violet","Thinking",""],["16:04:31","violet","Handing off","ledger"],["16:04:31","teal","Editing files","month-close.html"],["16:04:31","amber","Waiting for you","Which tone should the close summary use?"],["16:04:35","violet","Checking the work",""],["16:04:35","violet","Quality gate",""],["16:04:36","green","Done","the gate passed"]],"text":{"mac":"Download for macOS","win":"Download for Windows","linux":"Download for Linux","any":"Download","metaMac":"Version {version} for Macs with Apple silicon, {size}.","metaWin":"Version {version} for Windows 10 and 11, {size}.","metaLinux":"Version {version} as an AppImage for x64, {size}.","metaAny":"Version {version} for macOS, Windows and Linux.","intel":"This Mac seems to have an Intel processor. The app needs Apple silicon (M1 or later) for now.","button":"Download the {ext}, {size}"}}</script>
 <script src="assets/site.js" defer></script>
 </body>
 </html>

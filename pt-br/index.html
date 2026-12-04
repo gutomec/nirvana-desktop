@@ -38,110 +38,123 @@
   </nav>
   <a class="lang" href="../?lang=en" hreflang="en" lang="en" title="Read in English">English</a>
   <a class="btn btn-small" href="#download">Baixar</a>
+  <span class="progress" aria-hidden="true"></span>
 </header>
 
 <main id="main">
 <section class="hero band">
   <div class="hero-top">
-    <h1>Converse sobre o trabalho e receba tudo pronto</h1>
+    <h1 aria-label="Converse sobre o trabalho e receba tudo pronto"><span aria-hidden="true"><span class="w"><span style="--i:0">Converse</span></span> <span class="w"><span style="--i:1">sobre</span></span> <span class="w"><span style="--i:2">o</span></span> <span class="w"><span style="--i:3">trabalho</span></span> <span class="w"><span style="--i:4">e</span></span> <span class="w"><span style="--i:5">receba</span></span> <span class="w"><span style="--i:6">tudo</span></span> <span class="w"><span style="--i:7">pronto</span></span></span></h1>
     <div class="hero-side">
       <p class="lead">O Nirvana Desktop deixa suas empresas, squads e bots a uma conversa de distância. Você combina o que precisa, o Nirvana faz o trabalho em segundo plano e você acompanha cada etapa.</p>
       <div class="get">
-        <a class="btn" id="get" href="#download">Baixar</a>
+        <a class="btn magnet" id="get" href="#download">Baixar</a>
         <a class="get-others" href="#download">Windows e Linux</a>
       </div>
       <p class="get-meta" id="get-meta">Versão <span class="v">0.1.3</span> para macOS, Windows e Linux.</p>
       <p class="get-intel" id="get-intel" hidden>Este Mac parece ter processador Intel. Por enquanto, o app precisa de um chip Apple (M1 ou mais novo).</p>
     </div>
   </div>
-  <figure class="window">
+  <figure class="window" id="window">
     <img class="mascot" src="../assets/mascot.webp" width="440" height="379" alt="">
     <div class="frame">
       <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
       <img src="../assets/screens/run-question.webp" width="2560" height="1600" alt="O Nirvana Desktop com uma conversa sobre o fechamento do mês à esquerda e, à direita, o trabalho que ela começou: o squad ledger pergunta qual tom o resumo deve ter, com 14 minutos para a resposta." fetchpriority="high">
+      <span class="sheen" aria-hidden="true"></span>
+    </div>
+    <div class="events" aria-hidden="true">
+      <p class="events-head"><span class="events-title">Close the month of November.</span><span class="chip chip-green" id="events-state">delivered</span></p>
+      <ol class="events-list" id="events"><li><time>16:04:36</time><span class="chip chip-green">Done</span><span class="what">the gate passed</span></li><li><time>16:04:35</time><span class="chip chip-violet">Quality gate</span></li><li><time>16:04:35</time><span class="chip chip-violet">Checking the work</span></li><li><time>16:04:31</time><span class="chip chip-amber">Waiting for you</span><span class="what">Which tone should the close summary use?</span></li></ol>
     </div>
   </figure>
 </section>
 
 <section class="how band" id="how">
-  <div class="head">
+  <div class="head" data-reveal>
     <h2>Conversar é uma coisa, trabalhar é outra</h2>
     <p>A conversa é leve e rápida, e nunca começa um trabalho sozinha. O trabalho roda em segundo plano, com uma equipe inteira, e só começa quando você aperta o botão.</p>
   </div>
-  <ol class="steps">
-    <li class="step"><div class="step-text"><h3>Converse sobre o pedido</h3><p>Descreva o que você precisa. Seu chefe de gabinete pergunta o que falta, no programa de IA e no modelo que você escolher.</p></div><div class="shot crop" style="--x:0.194;--y:0.225;--w:0.418;--h:0.5;aspect-ratio:1.3376"><img src="../assets/screens/conversation.webp" width="2560" height="1600" alt="O chefe de gabinete faz duas perguntas sobre o resumo do mês e diz que o squad ledger pode fazer o trabalho." loading="lazy" decoding="async"></div></li>
-    <li class="step"><div class="step-text"><h3>Leia o briefing e comece</h3><p>A conversa vira um briefing curto, que você pode editar. Escolha quem faz, onde roda e quanto pode gastar. Nada acontece antes desse clique.</p></div><div class="shot"><img src="../assets/screens/start-work.webp" width="1344" height="1008" alt="A janela Start the work: o briefing, o squad que faz, o runtime, o limite de gasto e o modo restrito." loading="lazy" decoding="async"></div></li>
-    <li class="step"><div class="step-text"><h3>Responda quando ele perguntar</h3><p>Veja cada etapa e quem está trabalhando. Quando uma decisão é sua, o trabalho pergunta a você, com uma resposta padrão se você estiver ocupado, aqui ou no celular.</p></div><div class="shot crop" style="--x:0.632;--y:0.5;--w:0.36;--h:0.3;aspect-ratio:1.9200"><img src="../assets/screens/run-question.webp" width="2560" height="1600" alt="O painel Runs: o trabalho espera uma resposta, e o squad ledger pergunta qual tom o resumo deve ter." loading="lazy" decoding="async"></div></li>
-    <li class="step"><div class="step-text"><h3>Abra o resultado</h3><p>Os arquivos chegam à pasta do seu projeto, conferidos com o briefing, com quanto o trabalho custou e cada etapa que ele percorreu.</p></div><div class="shot"><img src="../assets/screens/run-delivered.webp" width="926" height="858" alt="Um trabalho entregue: cinco estações percorridas, a resposta dada, o controle de qualidade aprovado e um arquivo entregue, por dois centavos de dólar." loading="lazy" decoding="async"></div></li>
-  </ol>
+  <div class="steps-wrap">
+    <span class="track" aria-hidden="true"><span class="track-fill"></span></span>
+    <ol class="steps">
+      <li class="step"><div class="step-text" data-reveal><h3>Converse sobre o pedido</h3><p>Descreva o que você precisa. Seu chefe de gabinete pergunta o que falta, no programa de IA e no modelo que você escolher.</p></div><div class="shot crop" data-reveal style="--x:0.194;--y:0.225;--w:0.418;--h:0.5;--d:1;aspect-ratio:1.3376"><img src="../assets/screens/conversation.webp" width="2560" height="1600" alt="O chefe de gabinete faz duas perguntas sobre o resumo do mês e diz que o squad ledger pode fazer o trabalho." loading="lazy" decoding="async"></div></li>
+      <li class="step"><div class="step-text" data-reveal><h3>Leia o briefing e comece</h3><p>A conversa vira um briefing curto, que você pode editar. Escolha quem faz, onde roda e quanto pode gastar. Nada acontece antes desse clique.</p></div><div class="shot" data-reveal style="--d:1"><img src="../assets/screens/start-work.webp" width="1344" height="1008" alt="A janela Start the work: o briefing, o squad que faz, o runtime, o limite de gasto e o modo restrito." loading="lazy" decoding="async"></div></li>
+      <li class="step"><div class="step-text" data-reveal><h3>Responda quando ele perguntar</h3><p>Veja cada etapa e quem está trabalhando. Quando uma decisão é sua, o trabalho pergunta a você, com uma resposta padrão se você estiver ocupado, aqui ou no celular.</p></div><div class="shot crop" data-reveal style="--x:0.632;--y:0.5;--w:0.36;--h:0.3;--d:1;aspect-ratio:1.9200"><img src="../assets/screens/run-question.webp" width="2560" height="1600" alt="O painel Runs: o trabalho espera uma resposta, e o squad ledger pergunta qual tom o resumo deve ter." loading="lazy" decoding="async"></div></li>
+      <li class="step"><div class="step-text" data-reveal><h3>Abra o resultado</h3><p>Os arquivos chegam à pasta do seu projeto, conferidos com o briefing, com quanto o trabalho custou e cada etapa que ele percorreu.</p></div><div class="shot" data-reveal style="--d:1"><img src="../assets/screens/run-delivered.webp" width="926" height="858" alt="Um trabalho entregue: cinco estações percorridas, a resposta dada, o controle de qualidade aprovado e um arquivo entregue, por dois centavos de dólar." loading="lazy" decoding="async"></div></li>
+    </ol>
+  </div>
 </section>
 
 <section class="route-band band" aria-labelledby="route-h">
-  <div class="head">
+  <div class="head" data-reveal>
     <h2 id="route-h">Depois que você aperta Start, todo trabalho faz o mesmo caminho</h2>
     <p>Cada etapa fica registrada. O painel Runs mostra tudo enquanto acontece, e o registro fica com o projeto.</p>
   </div>
-  <div class="route">
+  <div class="route" id="route">
     <div class="loop" aria-hidden="true"><span>Revisão, quando a qualidade fica aquém</span></div>
     <span class="token" aria-hidden="true"></span>
     <ol class="stations">
-      <li><h3>Briefing</h3><p>O seu briefing, do jeito que você aprovou, vai para o engine com as respostas que você deu.</p></li>
-      <li><h3>Trabalho</h3><p>A empresa ou o squad certo faz o trabalho no seu runtime: pesquisa, escreve, constrói.</p></li>
-      <li><h3>Verificação</h3><p>O engine confere o que foi feito: arquivos que abrem, nenhum segredo vazado, o briefing cumprido.</p></li>
-      <li><h3>Qualidade</h3><p>O controle de qualidade avalia as entregas em relação ao briefing.</p></li>
-      <li><h3>Entrega</h3><p>Os arquivos chegam à pasta outputs do projeto, com um resumo do trabalho.</p></li>
+      <li style="--i:0;--at:0.3s"><i class="ping" aria-hidden="true"></i><h3>Briefing</h3><p>O seu briefing, do jeito que você aprovou, vai para o engine com as respostas que você deu.</p></li>
+      <li style="--i:1;--at:1.9s"><i class="ping" aria-hidden="true"></i><h3>Trabalho</h3><p>A empresa ou o squad certo faz o trabalho no seu runtime: pesquisa, escreve, constrói.</p></li>
+      <li style="--i:2;--at:3.7s"><i class="ping" aria-hidden="true"></i><h3>Verificação</h3><p>O engine confere o que foi feito: arquivos que abrem, nenhum segredo vazado, o briefing cumprido.</p></li>
+      <li style="--i:3;--at:5.5s"><i class="ping" aria-hidden="true"></i><h3>Qualidade</h3><p>O controle de qualidade avalia as entregas em relação ao briefing.</p></li>
+      <li style="--i:4;--at:7.3s"><i class="ping" aria-hidden="true"></i><h3>Entrega</h3><p>Os arquivos chegam à pasta outputs do projeto, com um resumo do trabalho.</p></li>
     </ol>
     <p class="loop-note">Revisão, quando a qualidade fica aquém.</p>
   </div>
 </section>
 
 <section class="features band" id="features">
-  <div class="head">
+  <div class="head" data-reveal>
     <h2>Tudo o que o trabalho precisa, no seu computador</h2>
     <p>Uma janela para a conversa, suas equipes, seus arquivos e os trabalhos em andamento, organizada do jeito que você trabalha.</p>
   </div>
-  <article class="panel wide">
+  <article class="panel wide glow" data-reveal>
     <div class="panel-text">
       <h3>Ele pode usar o seu computador, com o seu OK</h3>
       <p>Ligue o Computer e o seu chefe de gabinete roda comandos e muda arquivos no seu projeto. No Mac, ele também vê a tela e usa o mouse e o teclado nos seus apps. Cada ação que muda alguma coisa espera por você: permita uma vez, pelo resto da conversa ou nenhuma.</p>
       <ul class="ticks"><li>A própria janela do Nirvana Desktop e os avisos do sistema, de senhas e permissões, ficam fora do alcance dele.</li><li>Editar ou apagar uma mensagem também desfaz o que os comandos dela mudaram no projeto.</li></ul>
     </div>
-    <div class="shot crop" style="--x:0.194;--y:0.14;--w:0.428;--h:0.35;aspect-ratio:1.9566"><img src="../assets/screens/computer-ask.webp" width="2560" height="1600" alt="O chefe de gabinete quer rodar os testes e espera um OK: Allow once, Always allow bun ou Deny." loading="lazy" decoding="async"></div>
+    <div class="shot crop" data-reveal style="--x:0.194;--y:0.14;--w:0.428;--h:0.35;--d:1;aspect-ratio:1.9566"><img src="../assets/screens/computer-ask.webp" width="2560" height="1600" alt="O chefe de gabinete quer rodar os testes e espera um OK: Allow once, Always allow bun ou Deny." loading="lazy" decoding="async"></div>
   </article>
   <div class="pair">
-    <article class="panel">
-      <div class="shot crop" style="--x:0.26;--y:0.13;--w:0.36;--h:0.405;aspect-ratio:1.4222"><img src="../assets/screens/library.webp" width="2560" height="1600" alt="Uma empresa na biblioteca, com o organograma: um CEO, um redator e um designer." loading="lazy" decoding="async"></div>
+    <article class="panel glow" data-reveal>
+      <div class="shot crop" data-reveal style="--x:0.26;--y:0.13;--w:0.36;--h:0.405;--d:0;aspect-ratio:1.4222"><img src="../assets/screens/library.webp" width="2560" height="1600" alt="Uma empresa na biblioteca, com o organograma: um CEO, um redator e um designer." loading="lazy" decoding="async"></div>
       <div class="panel-text"><h3>Suas equipes fazem o trabalho, não um chatbot só</h3><p>O Nirvana trabalha com a sua biblioteca: empresas, organizações com cargos; squads, equipes com um processo; e mind-clones, jeitos de pensar. Deixe o Nirvana escolher, ou escolha você para cada pedido.</p></div>
     </article>
-    <article class="panel">
-      <div class="shot crop" style="--x:0.194;--y:0.14;--w:0.428;--h:0.4815;aspect-ratio:1.4222"><img src="../assets/screens/bot-chat.webp" width="2560" height="1600" alt="Uma conversa com o Poster Studio, um bot que lista os três tamanhos que faz." loading="lazy" decoding="async"></div>
+    <article class="panel glow" data-reveal style="--d:1">
+      <div class="shot crop" data-reveal style="--x:0.194;--y:0.14;--w:0.428;--h:0.4815;--d:0;aspect-ratio:1.4222"><img src="../assets/screens/bot-chat.webp" width="2560" height="1600" alt="Uma conversa com o Poster Studio, um bot que lista os três tamanhos que faz." loading="lazy" decoding="async"></div>
       <div class="panel-text"><h3>Bots só seus</h3><p>Dê a um bot um nome, uma função e o modelo em que ele roda. Converse com ele diretamente, ou passe a ele parte do trabalho e acompanhe tudo dentro da conversa. O que um bot quiser começar espera o seu OK.</p></div>
     </article>
   </div>
   <ul class="more">
-    <li><h3>Responda pelo celular</h3><p>Conecte um bot do Telegram só seu e cada pergunta dos seus trabalhos chega com um botão para cada opção. Só você fala com ele.</p></li>
-    <li><h3>Um navegador próprio</h3><p>Para você e para a IA, enquanto você vê cada clique. Os cookies ficam separados do seu navegador de sempre, e ele nunca baixa arquivos.</p></li>
-    <li><h3>Arquivos, terminais, painéis</h3><p>Um editor e terminais ao lado da conversa. Arraste qualquer painel para onde quiser e use ⌘K, ou Ctrl K, para ir a um trabalho, um arquivo ou um squad.</p></li>
-    <li><h3>Modelos com ranking</h3><p>Onde você escolhe um modelo, a posição dele nos rankings públicos do LMArena aparece ao lado, para você comparar antes.</p></li>
+    <li data-reveal><h3>Responda pelo celular</h3><p>Conecte um bot do Telegram só seu e cada pergunta dos seus trabalhos chega com um botão para cada opção. Só você fala com ele.</p></li>
+    <li data-reveal style="--d:1"><h3>Um navegador próprio</h3><p>Para você e para a IA, enquanto você vê cada clique. Os cookies ficam separados do seu navegador de sempre, e ele nunca baixa arquivos.</p></li>
+    <li data-reveal style="--d:2"><h3>Arquivos, terminais, painéis</h3><p>Um editor e terminais ao lado da conversa. Arraste qualquer painel para onde quiser e use ⌘K, ou Ctrl K, para ir a um trabalho, um arquivo ou um squad.</p></li>
+    <li data-reveal style="--d:3"><h3>Modelos com ranking</h3><p>Onde você escolhe um modelo, a posição dele nos rankings públicos do LMArena aparece ao lado, para você comparar antes.</p></li>
   </ul>
 </section>
 
 <section class="runtimes band" aria-labelledby="runtimes-h">
-  <div class="runtimes-text">
+  <div class="runtimes-text" data-reveal>
     <h2 id="runtimes-h">Funciona com a IA que você já paga</h2>
     <p>O Nirvana Desktop não tem modelos próprios e nunca pede uma chave de API. Ele usa os programas de IA do seu computador, conectados com a sua própria conta, então o trabalho conta no plano que você já tem. Ele procura estes:</p>
   </div>
+  <p class="runtimes-note" data-reveal style="--d:1">O Claude Code e o Codex fazem tudo o que o app oferece. Você escolhe o runtime de cada conversa, de cada bot e de cada trabalho; o Nirvana nunca troca por conta própria.</p>
   <ul class="names"><li>Claude Code</li><li>Codex</li><li>Antigravity CLI</li><li>Gemini CLI</li><li>Hermes Agent</li><li>Grok Build</li><li>Kimi Code</li><li>OpenCode</li><li>Qwen Code</li><li>Pi</li></ul>
-  <p class="runtimes-note">O Claude Code e o Codex fazem tudo o que o app oferece. Você escolhe o runtime de cada conversa, de cada bot e de cada trabalho; o Nirvana nunca troca por conta própria.</p>
+  <div class="marquee" aria-hidden="true">
+    <div class="row"><div class="track-x"><span>Claude Code</span><span>Codex</span><span>Antigravity CLI</span><span>Gemini CLI</span><span>Hermes Agent</span><span>Claude Code</span><span>Codex</span><span>Antigravity CLI</span><span>Gemini CLI</span><span>Hermes Agent</span></div></div>
+    <div class="row row-back"><div class="track-x"><span>Grok Build</span><span>Kimi Code</span><span>OpenCode</span><span>Qwen Code</span><span>Pi</span><span>Grok Build</span><span>Kimi Code</span><span>OpenCode</span><span>Qwen Code</span><span>Pi</span></div></div>
+  </div>
 </section>
 
 <section class="privacy band" id="privacy">
-  <div class="privacy-text">
+  <div class="privacy-text" data-reveal>
     <h2>Seu trabalho fica no seu computador</h2>
     <p>Suas conversas, projetos e arquivos ficam em pastas do seu computador. O app guarda uma cópia do que uma conversa muda, para você poder desfazer, por 30 dias.</p>
     <dl class="nos"><div><dt>Sem conta</dt><dd>Não há cadastro, nem servidor próprio.</dd></div><div><dt>Sem analytics</dt><dd>O app não conta, não rastreia e não relata o que você faz.</dd></div><div><dt>Nunca os seus tokens</dt><dd>O login acontece no próprio programa do runtime. O app nunca lê a senha nem o token dele.</dd></div></dl>
   </div>
-  <div class="privacy-table">
+  <div class="privacy-table" data-reveal style="--d:1">
     <div class="scroll">
       <table class="stack">
         <caption>Todas as vezes em que o próprio app usa a rede</caption>
@@ -160,41 +173,53 @@
 </section>
 
 <section class="engine band" aria-labelledby="engine-h">
-  <div class="engine-text">
+  <div class="head" data-reveal>
     <h2 id="engine-h">Construído sobre o engine do Nirvana-OS</h2>
-    <p>O engine faz o trabalho: escolhe a equipe, roda o trabalho, confere o resultado e entrega os arquivos. Ele é gratuito e funciona sozinho no terminal, com o comando <code>nrv</code>, e o trabalho começado por lá também aparece no painel Runs do app.</p>
-    <p><a class="arrow" href="https://github.com/gutomec/nirvana-os-engine">O engine no GitHub</a></p>
+    <div class="head-side">
+      <p>O engine faz o trabalho: escolhe a equipe, roda o trabalho, confere o resultado e entrega os arquivos. Ele é gratuito e funciona sozinho no terminal, com o comando <code>nrv</code>, e o trabalho começado por lá também aparece no painel Runs do app.</p>
+      <p><a class="arrow" href="https://github.com/gutomec/nirvana-os-engine">O engine no GitHub</a></p>
+    </div>
   </div>
-  <div class="engine-needs">
-    <h3>O que você precisa</h3>
-    <ol class="needs"><li>Um Mac com chip Apple, um PC com Windows 10 ou 11, ou um computador com Linux.</li><li>Um programa de IA conectado. O Claude Code ou o Codex fazem tudo o que o app oferece.</li><li>O engine do Nirvana-OS, versão 0.19.10 ou mais nova. Se ele faltar, o app instala na primeira abertura, sem direitos de administrador.</li></ol>
-    <h3>Para instalar o engine você mesmo</h3>
-    <p class="cmd-label">macOS e Linux</p>
-    <pre><code>curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash</code></pre>
-    <p class="cmd-label">Windows, no PowerShell</p>
-    <pre><code>irm https://gutomec.github.io/nirvana-os-engine/install.ps1 | iex</code></pre>
+  <figure class="core" id="core" role="img" aria-label="O que entra no engine e o que sai dele: entram o seu briefing, as suas respostas, a sua biblioteca e o seu runtime; saem os arquivos, um resumo do trabalho e o que o controle de qualidade encontrou.">
+    <canvas class="core-canvas" aria-hidden="true"></canvas>
+    <ul class="core-in" aria-hidden="true"><li style="--c:#b3a9ff">O briefing aprovado</li><li style="--c:#5ee7df">Suas respostas</li><li style="--c:#f5b74f">Suas empresas e squads</li><li style="--c:#ff5b50">Seu runtime e modelo</li></ul>
+    <div class="core-ring" aria-hidden="true"><span>Nirvana-OS</span></div>
+    <ul class="core-out" aria-hidden="true"><li style="--c:#3ddc97">Arquivos em outputs/</li><li style="--c:#5ee7df">Um resumo do trabalho</li><li style="--c:#b3a9ff">O que a qualidade encontrou</li></ul>
+  </figure>
+  <div class="engine-needs" data-reveal>
+    <div>
+      <h3>O que você precisa</h3>
+      <ol class="needs"><li>Um Mac com chip Apple, um PC com Windows 10 ou 11, ou um computador com Linux.</li><li>Um programa de IA conectado. O Claude Code ou o Codex fazem tudo o que o app oferece.</li><li>O engine do Nirvana-OS, versão 0.19.10 ou mais nova. Se ele faltar, o app instala na primeira abertura, sem direitos de administrador.</li></ol>
+    </div>
+    <div class="install">
+      <h3>Para instalar o engine você mesmo</h3>
+      <p class="cmd-label">macOS e Linux</p>
+      <pre><code>curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash</code></pre>
+      <p class="cmd-label">Windows, no PowerShell</p>
+      <pre><code>irm https://gutomec.github.io/nirvana-os-engine/install.ps1 | iex</code></pre>
+    </div>
   </div>
 </section>
 
 <section class="download band" id="download">
-  <div class="head">
+  <div class="head" data-reveal>
     <h2>Baixe o Nirvana Desktop</h2>
     <p id="dl-intro">Versão <span class="v">0.1.3</span>. Os instaladores ainda não são assinados, então a primeira abertura pede um clique a mais que o normal.</p>
   </div>
   <div class="oses">
-<article class="os" id="get-mac">
+<article class="os" id="get-mac" data-reveal>
   <h3>macOS</h3>
   <p class="os-sub">Para Macs com chip Apple (M1 ou mais novo).</p>
   <a class="btn btn-line" data-dl="mac" href="https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3-arm64.dmg">Baixar o .dmg, 122 MB</a>
   <ol class="first"><li>Arraste o Nirvana Desktop para Aplicativos e abra. Quando o macOS disser que não abriu, clique em <b>Concluído</b>.</li><li>Em Ajustes do Sistema, Privacidade e Segurança, clique em <b>Abrir Mesmo Assim</b> ao lado de “O Nirvana Desktop foi bloqueado” e confirme.</li><li>Abra o app de novo e clique em <b>Abrir Mesmo Assim</b>. Daí em diante ele abre normalmente.</li></ol>
 </article>
-<article class="os" id="get-win">
+<article class="os" id="get-win" data-reveal style="--d:1">
   <h3>Windows</h3>
   <p class="os-sub">Para Windows 10 e 11, 64 bits.</p>
   <a class="btn btn-line" data-dl="win" href="https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-Setup-0.1.3.exe">Baixar o .exe, 121 MB</a>
   <ol class="first"><li>Rode o instalador.</li><li>Quando o Windows disser que protegeu o computador, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</li></ol>
 </article>
-<article class="os" id="get-linux">
+<article class="os" id="get-linux" data-reveal style="--d:2">
   <h3>Linux</h3>
   <p class="os-sub">Um AppImage para x64.</p>
   <a class="btn btn-line" data-dl="linux" href="https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3.AppImage">Baixar o .AppImage, 126 MB</a>
@@ -205,11 +230,21 @@
 </section>
 
 <section class="closing band" aria-labelledby="closing-h">
-  <img class="closing-mascot" src="../assets/mascot.webp" width="440" height="379" alt="" loading="lazy">
-  <div>
+  <div class="closing-art" id="closing-art" aria-hidden="true">
+    <span class="bubble" style="--x:8%;--s:18px;--d:0s;--t:7s"></span>
+    <span class="bubble" style="--x:22%;--s:10px;--d:2.4s;--t:9s"></span>
+    <span class="bubble" style="--x:78%;--s:14px;--d:1.1s;--t:8s"></span>
+    <span class="bubble" style="--x:88%;--s:9px;--d:3.6s;--t:10s"></span>
+    <span class="bubble" style="--x:14%;--s:8px;--d:5.2s;--t:8.5s"></span>
+    <span class="bubble" style="--x:66%;--s:12px;--d:4.4s;--t:9.5s"></span>
+    <span class="bubble" style="--x:40%;--s:7px;--d:6.1s;--t:7.5s"></span>
+    <span class="bubble" style="--x:94%;--s:16px;--d:6.8s;--t:11s"></span>
+    <img class="closing-mascot" src="../assets/mascot.webp" width="440" height="379" alt="" loading="lazy">
+  </div>
+  <div data-reveal>
     <h2 id="closing-h">Converse sobre o trabalho. Depois veja ficar pronto.</h2>
     <p>Download gratuito para macOS, Windows e Linux.</p>
-    <a class="btn" id="get-again" href="#download">Baixar</a>
+    <a class="btn magnet" id="get-again" href="#download">Baixar</a>
   </div>
 </section>
 </main>
@@ -227,7 +262,8 @@
   <p class="small">Nirvana Desktop™ e Nirvana-OS™ são marcas de Luiz Gustavo Vieira Rodrigues. © 2026.</p>
   <p class="small">Esta página não tem analytics nem cookies. Ela pergunta ao GitHub qual é a versão mais nova, como o app faz.</p>
 </footer>
-<script type="application/json" id="release">{"release":{"version":"0.1.3","page":"https://github.com/gutomec/nirvana-desktop/releases/tag/v0.1.3","mac":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3-arm64.dmg","size":127990728,"name":"Nirvana-Desktop-0.1.3-arm64.dmg"},"win":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-Setup-0.1.3.exe","size":127028136,"name":"Nirvana-Desktop-Setup-0.1.3.exe"},"linux":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3.AppImage","size":132485752,"name":"Nirvana-Desktop-0.1.3.AppImage"}},"text":{"mac":"Baixar para macOS","win":"Baixar para Windows","linux":"Baixar para Linux","any":"Baixar","metaMac":"Versão {version} para Macs com chip Apple, {size}.","metaWin":"Versão {version} para Windows 10 e 11, {size}.","metaLinux":"Versão {version} em AppImage para x64, {size}.","metaAny":"Versão {version} para macOS, Windows e Linux.","intel":"Este Mac parece ter processador Intel. Por enquanto, o app precisa de um chip Apple (M1 ou mais novo).","button":"Baixar o {ext}, {size}"}}</script>
+<button class="pause" id="pause" type="button" data-play="Retomar animações" data-pause="Pausar animações"><span>Pausar animações</span></button>
+<script type="application/json" id="release">{"release":{"version":"0.1.3","page":"https://github.com/gutomec/nirvana-desktop/releases/tag/v0.1.3","mac":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3-arm64.dmg","size":127990728,"name":"Nirvana-Desktop-0.1.3-arm64.dmg"},"win":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-Setup-0.1.3.exe","size":127028136,"name":"Nirvana-Desktop-Setup-0.1.3.exe"},"linux":{"url":"https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.3/Nirvana-Desktop-0.1.3.AppImage","size":132485752,"name":"Nirvana-Desktop-0.1.3.AppImage"}},"events":[["16:04:31","violet","Thinking",""],["16:04:31","violet","Handing off","ledger"],["16:04:31","teal","Editing files","month-close.html"],["16:04:31","amber","Waiting for you","Which tone should the close summary use?"],["16:04:35","violet","Checking the work",""],["16:04:35","violet","Quality gate",""],["16:04:36","green","Done","the gate passed"]],"text":{"mac":"Baixar para macOS","win":"Baixar para Windows","linux":"Baixar para Linux","any":"Baixar","metaMac":"Versão {version} para Macs com chip Apple, {size}.","metaWin":"Versão {version} para Windows 10 e 11, {size}.","metaLinux":"Versão {version} em AppImage para x64, {size}.","metaAny":"Versão {version} para macOS, Windows e Linux.","intel":"Este Mac parece ter processador Intel. Por enquanto, o app precisa de um chip Apple (M1 ou mais novo).","button":"Baixar o {ext}, {size}"}}</script>
 <script src="../assets/site.js" defer></script>
 </body>
 </html>
