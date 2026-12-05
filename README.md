@@ -34,7 +34,7 @@ The `.zip`, `.blockmap` and `latest*.yml` files are what the app downloads to up
 - **Windows.** The installer is not signed yet. When Windows says it protected your PC, press **More info**, then **Run anyway**.
 - **Linux.** Make the file executable with `chmod +x Nirvana*.AppImage`, then open it.
 
-The app's help, behind the **?** button, explains the rest.
+The app speaks English, Portuguese and Spanish, following your computer's language; **Settings → Language** changes it. Its help, behind the **?** button, explains the rest.
 
 ## Em português
 
@@ -66,4 +66,36 @@ Na primeira abertura:
 - **Windows.** O instalador ainda não é assinado. Quando o Windows disser que protegeu o computador, clique em **Mais informações** e depois em **Executar assim mesmo**.
 - **Linux.** Torne o arquivo executável com `chmod +x Nirvana*.AppImage` e abra.
 
-A ajuda do app, no botão **?**, explica o resto.
+O app fala português, inglês e espanhol, conforme o idioma do seu computador; **Configurações → Idioma** muda isso. A ajuda dele, no botão **?**, explica o resto.
+
+## En español
+
+**[Mira lo que hace y descárgalo](https://gutomec.github.io/nirvana-desktop/es/)**
+
+Nirvana Desktop es el espacio de trabajo del [motor Nirvana-OS](https://github.com/gutomec/nirvana-os-engine) en tu computadora. El motor hace el trabajo, con tus empresas, squads y mind-clones; la app es donde conversas sobre la solicitud, empiezas el trabajo y lo sigues hasta la entrega.
+
+Este repositorio guarda las versiones de la app. Los instaladores de cada versión para macOS, Windows y Linux están en [Releases](https://github.com/gutomec/nirvana-desktop/releases), la más nueva arriba, y las anteriores siguen ahí.
+
+Lo que necesita:
+
+- **El motor Nirvana-OS, versión 0.19.10 o posterior.** Si no está instalado, la app ofrece instalarlo en la primera apertura, con el instalador oficial del motor y sin permisos de administrador. Para instalarlo tú mismo, ejecuta `curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash` en macOS o Linux, o `irm https://gutomec.github.io/nirvana-os-engine/install.ps1 | iex` en PowerShell en Windows.
+- **Un runtime de IA instalado y con tu sesión iniciada**, como Claude Code, Codex o Antigravity. La app lo encuentra en tu computadora y trabaja con tu propia cuenta; nunca lee tus contraseñas ni tus tokens.
+
+| Sistema | Archivo |
+| --- | --- |
+| macOS con Apple silicon (M1 o posterior) | el `.dmg` |
+| Windows 10 u 11, de 64 bits | el `.exe` |
+| Linux, x64 | el `.AppImage` |
+
+En la primera apertura:
+
+- **macOS.** La app todavía no está firmada por Apple, así que la primera vez macOS dice que no la abrió.
+  1. Arrastra Nirvana Desktop del `.dmg` a Aplicaciones y ábrela. Cuando macOS diga que no la abrió, cierra el aviso sin moverla a la papelera.
+  2. Abre Configuración del Sistema → Privacidad y seguridad y desplázate hasta Seguridad. Junto al aviso de que Nirvana Desktop se bloqueó, pulsa **Abrir igualmente** y confirma con tu contraseña o Touch ID.
+  3. Abre la app de nuevo y pulsa **Abrir igualmente**. Desde entonces se abre como siempre.
+
+  El botón **Abrir igualmente** aparece durante cerca de una hora después del aviso; si ya no está, abre la app una vez más. Cada `.dmg` nuevo lo pide de nuevo.
+- **Windows.** El instalador todavía no está firmado. Cuando Windows diga que protegió tu PC, pulsa **Más información** y luego **Ejecutar de todas formas**.
+- **Linux.** Haz ejecutable el archivo con `chmod +x Nirvana*.AppImage` y ábrelo.
+
+La app habla español, inglés y portugués, según el idioma de tu computadora; **Configuración → Idioma** lo cambia. Su ayuda, en el botón **?**, explica el resto.
