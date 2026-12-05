@@ -1,271 +1,1191 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nirvana Desktop</title>
-<meta name="description" content="Converse sobre o pedido com a IA que você já usa, comece o trabalho quando quiser e acompanhe cada etapa no seu computador. Para macOS, Windows e Linux.">
-<meta name="theme-color" content="#14122b">
-<meta name="color-scheme" content="dark">
-<link rel="canonical" href="https://gutomec.github.io/nirvana-desktop/pt-br/">
-<link rel="alternate" hreflang="en" href="https://gutomec.github.io/nirvana-desktop/">
-<link rel="alternate" hreflang="pt-BR" href="https://gutomec.github.io/nirvana-desktop/pt-br/">
-<link rel="alternate" hreflang="es" href="https://gutomec.github.io/nirvana-desktop/es/">
-<link rel="alternate" hreflang="x-default" href="https://gutomec.github.io/nirvana-desktop/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Nirvana Desktop">
-<meta property="og:title" content="Nirvana Desktop: converse sobre o trabalho e receba tudo pronto">
-<meta property="og:description" content="Converse sobre o pedido com a IA que você já usa, comece o trabalho quando quiser e acompanhe cada etapa no seu computador. Para macOS, Windows e Linux.">
-<meta property="og:url" content="https://gutomec.github.io/nirvana-desktop/pt-br/">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:image" content="https://gutomec.github.io/nirvana-desktop/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nirvana Desktop · Espaço de trabalho desktop para o Nirvana-OS</title>
+  <meta name="description" content="Converse sobre o pedido com a IA que você já assina, aprove o briefing e acompanhe suas empresas, squads e mind-clones no computador. Download gratuito para macOS, Windows e Linux.">
+  <link rel="canonical" href="https://gutomec.github.io/nirvana-desktop/pt-br/">
+  <meta name="theme-color" content="#F2F2F4">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nirvana Desktop">
+  <meta property="og:title" content="Nirvana Desktop · Espaço de trabalho desktop para o Nirvana-OS">
+  <meta property="og:description" content="Converse com clareza e receba o trabalho pronto no seu computador. Download gratuito da Versão 0.1.9 para macOS, Windows e Linux.">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://gutomec.github.io/nirvana-desktop/pt-br/assets/media/og-nirvana-desktop.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nirvana Desktop · Espaço de trabalho desktop para o Nirvana-OS">
+  <meta name="twitter:description" content="Converse com clareza e receba o trabalho pronto no seu computador. Download gratuito para macOS, Windows e Linux.">
+  <meta name="twitter:image" content="https://gutomec.github.io/nirvana-desktop/pt-br/assets/media/og-nirvana-desktop.jpg">
+  <link rel="icon" type="image/png" href="assets/media/favicon.png">
+  <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/page.css">
 </head>
-<body>
-<a class="skip" href="#main">Pular para o conteúdo</a>
-<header class="nav band">
-  <a class="brand" href="../pt-br/" aria-label="Nirvana Desktop"><img src="../assets/icon.png" width="32" height="32" alt=""><span>Nirvana Desktop</span></a>
-  <nav class="links" aria-label="Nirvana Desktop">
-    <a href="#how">Como funciona</a>
-    <a href="#features">Recursos</a>
-    <a href="#privacy">Privacidade</a>
-  </nav>
-  <span class="langs"><a class="lang" href="../?lang=en" hreflang="en" lang="en" title="Read in English" aria-label="English"><span class="lang-long">English</span><span class="lang-short" aria-hidden="true">EN</span></a><a class="lang" href="../es/" hreflang="es" lang="es" title="Leer en español" aria-label="Español"><span class="lang-long">Español</span><span class="lang-short" aria-hidden="true">ES</span></a></span>
-  <a class="btn btn-small" href="#download">Baixar</a>
-  <span class="progress" aria-hidden="true"></span>
-</header>
+<body class="mw-page" data-mw-ds="bento" id="topo">
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
 
-<main id="main">
-<section class="hero band">
-  <div class="hero-top">
-    <h1 aria-label="Converse sobre o trabalho e receba tudo pronto"><span aria-hidden="true"><span class="w"><span style="--i:0">Converse</span></span> <span class="w"><span style="--i:1">sobre</span></span> <span class="w"><span style="--i:2">o</span></span> <span class="w"><span style="--i:3">trabalho</span></span> <span class="w"><span style="--i:4">e</span></span> <span class="w"><span style="--i:5">receba</span></span> <span class="w"><span style="--i:6">tudo</span></span> <span class="w"><span style="--i:7">pronto</span></span></span></h1>
-    <div class="hero-side">
-      <p class="lead">O Nirvana Desktop deixa suas empresas, squads e bots a uma conversa de distância. Você combina o que precisa, o Nirvana faz o trabalho em segundo plano e você acompanha cada etapa.</p>
-      <div class="get">
-        <a class="btn magnet" id="get" href="#download">Baixar</a>
-        <a class="get-others" href="#download">Windows e Linux</a>
+  <!-- ======================================================================
+       HEADER: Minimal Sticky Architectural Bar (5 links total <= 7)
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="#topo" aria-label="Nirvana Desktop, voltar ao topo">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#1B1B1F"/>
+          <rect x="7" y="7" width="18" height="4.5" rx="2.25" fill="#FFFFFF"/>
+          <rect x="7" y="13.75" width="18" height="4.5" rx="2.25" fill="#DEDEE3"/>
+          <rect x="7" y="20.5" width="11.5" height="4.5" rx="2.25" fill="#C2410C"/>
+        </svg>
+        <span>Nirvana Desktop</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link" href="#pipeline">Pipeline</a>
+        <a class="nav-link" href="#arquitetura">Arquitetura</a>
+        <a class="nav-link" href="#recursos">Recursos</a>
+        <a class="nav-link" href="#privacidade">Privacidade</a>
+        <a class="nav-link" href="https://github.com/gutomec/nirvana-desktop" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.86.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn--sm" href="#baixar">Baixar</a>
+        <button class="nav-menu-btn" id="nav-menu-btn" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
       </div>
-      <p class="get-meta" id="get-meta">Versão <span class="v">0.1.9</span> para macOS, Windows e Linux.</p>
-      <p class="get-intel" id="get-intel" hidden>Este Mac parece ter processador Intel. Por enquanto, o app precisa de um chip Apple (M1 ou mais novo).</p>
     </div>
-  </div>
-  <figure class="window" id="window">
-    <img class="mascot" src="../assets/mascot.webp" width="440" height="379" alt="">
-    <div class="frame">
-      <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
-      <img src="../assets/screens/pt-br/run-question.webp" width="2560" height="1600" alt="O Nirvana Desktop com uma conversa sobre o fechamento do mês à esquerda e, à direita, o trabalho que ela começou: o squad ledger pergunta qual tom o resumo deve ter, com 14 minutos para a resposta." fetchpriority="high">
-      <span class="sheen" aria-hidden="true"></span>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a class="nav-link" href="#pipeline">Pipeline em 5 etapas</a>
+        <a class="nav-link" href="#arquitetura">Arquitetura local</a>
+        <a class="nav-link" href="#recursos">Recursos do app</a>
+        <a class="nav-link" href="#privacidade">Privacidade verificável</a>
+        <a class="nav-link" href="https://github.com/gutomec/nirvana-desktop" target="_blank" rel="noopener noreferrer">Avaliar no GitHub</a>
+      </div>
     </div>
-    <div class="events" aria-hidden="true">
-      <p class="events-head"><span class="events-title">Close the month of November.</span><span class="chip chip-green" id="events-state">delivered</span></p>
-      <ol class="events-list" id="events"><li><time>16:04:36</time><span class="chip chip-green">Done</span><span class="what">the gate passed</span></li><li><time>16:04:35</time><span class="chip chip-violet">Quality gate</span></li><li><time>16:04:35</time><span class="chip chip-violet">Checking the work</span></li><li><time>16:04:31</time><span class="chip chip-amber">Waiting for you</span><span class="what">Which tone should the close summary use?</span></li></ol>
+  </header>
+
+  <main id="main">
+    <!-- ====================================================================
+         SECTION 1: HERO + INTERACTIVE LIVE WORKSPACE SIMULATOR
+         ==================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-top" data-reveal data-reveal-delay="0">
+          <div class="hero-meta-strip">
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span data-offer-line="OS-03">Versão 0.1.9</span>
+            </span>
+            <span class="flat-tag" data-offer-line="OS-01">Download gratuito</span>
+            <span class="flat-tag" data-offer-line="OS-02">macOS, Windows e Linux</span>
+          </div>
+
+          <h1 class="display-title">
+            Converse com clareza.<br>
+            Receba o trabalho <span class="title-muted">pronto no seu computador.</span>
+          </h1>
+
+          <p class="lead">
+            O espaço de trabalho desktop do Nirvana-OS. Você alinha o pedido em uma conversa leve, aprova um briefing curto e deixa suas empresas, squads e mind-clones executarem em segundo plano usando a IA que você já paga.
+          </p>
+
+          <div class="btn-row hero-ctas">
+            <a class="btn btn-primary btn--lg" href="#baixar" data-magnetic>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12"/>
+                <path d="m7 10 5 5 5-5"/>
+                <path d="M5 21h14"/>
+              </svg>
+              <span>Baixar Nirvana Desktop</span>
+            </a>
+            <a class="btn btn-secondary btn--lg" href="https://github.com/gutomec/nirvana-desktop" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.86.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
+              </svg>
+              <span>Avaliar no GitHub</span>
+            </a>
+          </div>
+          <p class="hero-os-note">
+            Sem conta, sem servidor próprio e sem chave de API extra · instaladores oficiais em GitHub Releases.
+          </p>
+        </div>
+
+        <!-- Interactive Desktop Workspace Simulator -->
+        <div class="workspace-window" id="workspace" data-reveal data-reveal-delay="120" aria-label="Simulador interativo do espaço de trabalho Nirvana Desktop">
+          <div class="window-chrome">
+            <div class="window-dots" aria-hidden="true">
+              <span class="window-dot window-dot--accent"></span>
+              <span class="window-dot"></span>
+              <span class="window-dot"></span>
+            </div>
+            <span class="window-title">~/projetos/lancamento-produto · Nirvana Desktop</span>
+            <span class="window-status" id="ws-live-status">Conversa leve · nenhuma execução disparada</span>
+          </div>
+
+          <div class="window-body">
+            <div class="window-sidebar" role="tablist" aria-label="Modos do espaço de trabalho">
+              <button class="ws-tab" type="button" role="tab" aria-selected="true" data-ws-tab="conversa" aria-controls="ws-panel-conversa">
+                <span>1. Conversa</span>
+                <span class="ws-tab-count">Chat</span>
+              </button>
+              <button class="ws-tab" type="button" role="tab" aria-selected="false" data-ws-tab="briefing" aria-controls="ws-panel-briefing">
+                <span>2. Briefing</span>
+                <span class="ws-tab-count">OK</span>
+              </button>
+              <button class="ws-tab" type="button" role="tab" aria-selected="false" data-ws-tab="execucoes" aria-controls="ws-panel-execucoes">
+                <span>3. Execuções</span>
+                <span class="ws-tab-count">5/5</span>
+              </button>
+              <button class="ws-tab" type="button" role="tab" aria-selected="false" data-ws-tab="entregas" aria-controls="ws-panel-entregas">
+                <span>4. Entregas</span>
+                <span class="ws-tab-count">Local</span>
+              </button>
+
+              <div class="ws-sidebar-footer">
+                <strong>Runtime ativo</strong>
+                <span class="mono">Claude Code · sua conta</span>
+              </div>
+            </div>
+
+            <div class="window-stage">
+              <!-- Panel 1: Conversa -->
+              <div class="ws-panel" id="ws-panel-conversa" data-ws-panel="conversa" role="tabpanel">
+                <div class="ws-panel-head">
+                  <h2 class="ws-panel-title">Chefe de gabinete · alinhamento rápido</h2>
+                  <span class="flat-tag flat-tag--accent">Experimente clicar nos botões abaixo</span>
+                </div>
+                <div class="chat-stack">
+                  <div class="chat-bubble chat-bubble--user">
+                    Preciso preparar o fechamento mensal de vendas e uma página limpa para apresentar os números à diretoria.
+                  </div>
+                  <div class="chat-bubble chat-bubble--chief">
+                    <span class="chat-author">Chefe de gabinete</span>
+                    Posso estruturar o briefing com a sua empresa de análise e o squad web. Prefere manter a página em tema claro com resumo executivo no topo e abrir o resultado direto em <span class="mono">outputs/</span>?
+                  </div>
+                </div>
+                <div class="ws-action-bar">
+                  <span class="ws-hint">A conversa nunca começa trabalho pesado sozinha.</span>
+                  <button class="btn btn-primary btn--sm" type="button" data-ws-jump="briefing">Gerar briefing curto</button>
+                </div>
+              </div>
+
+              <!-- Panel 2: Briefing -->
+              <div class="ws-panel" id="ws-panel-briefing" data-ws-panel="briefing" role="tabpanel" hidden>
+                <div class="ws-panel-head">
+                  <h2 class="ws-panel-title">Briefing editável antes de começar</h2>
+                  <span class="flat-tag">Nada roda antes do clique</span>
+                </div>
+                <div class="brief-grid">
+                  <div class="brief-cell">
+                    <span class="brief-label">Quem executa</span>
+                    <span class="brief-value">Empresa e squad da sua pasta local</span>
+                  </div>
+                  <div class="brief-cell">
+                    <span class="brief-label">Runtime escolhido</span>
+                    <span class="brief-value mono">Claude Code (sessão local)</span>
+                  </div>
+                  <div class="brief-cell">
+                    <span class="brief-label">Entregáveis esperados</span>
+                    <span class="brief-value">Relatório + página HTML validada</span>
+                  </div>
+                  <div class="brief-cell">
+                    <span class="brief-label">Destino dos arquivos</span>
+                    <span class="brief-value mono">outputs/fechamento/</span>
+                  </div>
+                </div>
+                <div class="ws-action-bar">
+                  <span class="ws-hint">Você pode editar qualquer campo antes de autorizar.</span>
+                  <button class="btn btn-primary btn--sm" type="button" data-ws-jump="execucoes">Começar o trabalho</button>
+                </div>
+              </div>
+
+              <!-- Panel 3: Execuções -->
+              <div class="ws-panel" id="ws-panel-execucoes" data-ws-panel="execucoes" role="tabpanel" hidden>
+                <div class="ws-panel-head">
+                  <h2 class="ws-panel-title">Painel Execuções · acompanhamento ao vivo</h2>
+                  <span class="flat-tag flat-tag--warn">Decisão humana opcional</span>
+                </div>
+                <div class="sim-steps">
+                  <div class="sim-step is-done"><strong>01 Briefing</strong><span>Concluído</span></div>
+                  <div class="sim-step is-done"><strong>02 Trabalho</strong><span>Concluído</span></div>
+                  <div class="sim-step is-done"><strong>03 Verificação</strong><span>Concluído</span></div>
+                  <div class="sim-step is-waiting" id="sim-step-4"><strong>04 Qualidade</strong><span>Pergunta aberta</span></div>
+                  <div class="sim-step" id="sim-step-5"><strong>05 Entrega</strong><span>Pendente</span></div>
+                </div>
+                <div class="decision-prompt">
+                  <p id="sim-decision-result">
+                    <strong>Aguardando você:</strong> qual tom o resumo executivo deve usar? (Se você estiver ocupado, o padrão entra automaticamente.)
+                  </p>
+                  <div class="perm-actions">
+                    <button class="mini-btn" type="button" aria-pressed="false" data-sim-choice="Tom técnico direto">Tom técnico direto</button>
+                    <button class="mini-btn" type="button" aria-pressed="false" data-sim-choice="Tom executivo conciso (padrão)">Tom executivo conciso (padrão)</button>
+                    <button class="btn btn-secondary btn--sm" type="button" data-ws-jump="entregas">Abrir entregas</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 4: Entregas -->
+              <div class="ws-panel" id="ws-panel-entregas" data-ws-panel="entregas" role="tabpanel" hidden>
+                <div class="ws-panel-head">
+                  <h2 class="ws-panel-title">Arquivos conferidos na pasta do projeto</h2>
+                  <span class="flat-tag flat-tag--success">Gate aprovado</span>
+                </div>
+                <div class="delivery-list">
+                  <div class="delivery-row">
+                    <span class="mono">outputs/fechamento/index.html</span>
+                    <span class="flat-tag flat-tag--success">Contraste e responsividade conferidos</span>
+                  </div>
+                  <div class="delivery-row">
+                    <span class="mono">outputs/fechamento/_SUMMARY.md</span>
+                    <span class="flat-tag">Resumo, decisões e etapas registradas</span>
+                  </div>
+                  <div class="delivery-row">
+                    <span class="mono">outputs/fechamento/qa/veredito.md</span>
+                    <span class="flat-tag">Veredito: aprovado · 0 segredos vazados</span>
+                  </div>
+                </div>
+                <div class="ws-action-bar">
+                  <span class="ws-hint">Tudo salvo localmente com histórico de reversão de 30 dias.</span>
+                  <button class="btn btn-secondary btn--sm" type="button" data-ws-jump="conversa">Reiniciar simulação</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Verified Bento KPI Tiles -->
+        <div class="kpi-grid" data-reveal data-reveal-delay="180">
+          <div class="bento-tile kpi-tile">
+            <span class="tile-kicker">Runtimes locais</span>
+            <div class="kpi-num tabular">10</div>
+            <p class="tile-body">Programas de IA suportados com a sua conta atual, sem pedir nova chave de API.</p>
+          </div>
+          <div class="bento-tile kpi-tile">
+            <span class="tile-kicker">Fluxo determinístico</span>
+            <div class="kpi-num tabular">5</div>
+            <p class="tile-body">Etapas auditáveis de briefing à entrega, com gate de qualidade e revisão automática.</p>
+          </div>
+          <div class="bento-tile kpi-tile">
+            <span class="tile-kicker">Privacidade nativa</span>
+            <div class="kpi-num tabular">0</div>
+            <p class="tile-body">Contas obrigatórias, servidores próprios ou analytics. Tudo fica no seu computador.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: SIGNATURE MOTION — STICKY 5-STAGE PIPELINE RUNWAY (#pipeline)
+         ==================================================================== -->
+    <section class="section pipeline-section" id="pipeline">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Pipeline determinístico</span>
+          <h2 class="section-title">
+            Cinco etapas fixas<br>
+            <span class="title-muted">entre o seu OK e a entrega.</span>
+          </h2>
+          <p class="lead">
+            Depois que você aperta Começar o trabalho, toda execução percorre o mesmo caminho registrado. Role ou clique em qualquer etapa para inspecionar cada passo.
+          </p>
+        </div>
+
+        <div class="pipeline-runway" id="pipeline-runway">
+          <div class="pipeline-sticky">
+            <!-- Connected Step Rail (Uniform Connectedness) -->
+            <div class="pipeline-rail-wrap" aria-label="Etapas do pipeline Nirvana-OS">
+              <div class="pipeline-track" aria-hidden="true">
+                <div class="pipeline-track-fill" id="pipeline-track-fill"></div>
+              </div>
+
+              <button class="pipeline-step-btn is-active" type="button" data-pipe-step="0" aria-current="step">
+                <span class="pipeline-step-num tabular">01</span>
+                <span>
+                  <span class="pipeline-step-title">Briefing</span>
+                  <span class="pipeline-step-desc">O pedido aprovado trava escopo, equipe, runtime e limite antes de qualquer ação.</span>
+                </span>
+              </button>
+
+              <button class="pipeline-step-btn" type="button" data-pipe-step="1" aria-current="false">
+                <span class="pipeline-step-num tabular">02</span>
+                <span>
+                  <span class="pipeline-step-title">Trabalho</span>
+                  <span class="pipeline-step-desc">A empresa ou squad certo pesquisa, escreve e constrói em segundo plano no seu runtime.</span>
+                </span>
+              </button>
+
+              <button class="pipeline-step-btn" type="button" data-pipe-step="2" aria-current="false">
+                <span class="pipeline-step-num tabular">03</span>
+                <span>
+                  <span class="pipeline-step-title">Verificação</span>
+                  <span class="pipeline-step-desc">Checagem objetiva: arquivos que abrem, zero segredo vazado e requisitos cumpridos.</span>
+                </span>
+              </button>
+
+              <button class="pipeline-step-btn" type="button" data-pipe-step="3" aria-current="false">
+                <span class="pipeline-step-num tabular">04</span>
+                <span>
+                  <span class="pipeline-step-title">Qualidade</span>
+                  <span class="pipeline-step-desc">Avaliação rigorosa contra o briefing, com revisão automática se algum item ficar aquém.</span>
+                </span>
+              </button>
+
+              <button class="pipeline-step-btn" type="button" data-pipe-step="4" aria-current="false">
+                <span class="pipeline-step-num tabular">05</span>
+                <span>
+                  <span class="pipeline-step-title">Entrega</span>
+                  <span class="pipeline-step-desc">Arquivos finais chegam à pasta outputs do projeto com resumo e trilha completa.</span>
+                </span>
+              </button>
+            </div>
+
+            <!-- Synchronized Telemetry Stage -->
+            <div class="bento-tile bento-tile--lg pipeline-stage" aria-live="polite">
+              <div>
+                <div class="stage-top-bar">
+                  <span class="mono" id="stage-num">Etapa 01 de 05</span>
+                  <span class="flat-tag flat-tag--accent" id="stage-badge">Aprovação explícita</span>
+                </div>
+                <h3 class="tile-title" id="stage-title" style="margin-top: 18px;">
+                  O pedido vira um contrato curto antes de gastar um único token.
+                </h3>
+                <p class="tile-body" id="stage-desc" style="margin-bottom: 18px;">
+                  Você edita o escopo, escolhe quem executa, define o runtime e trava o teto. Nada começa enquanto você não clicar em Começar o trabalho.
+                </p>
+
+                <div class="stage-visual-card">
+                  <div class="stage-kv-list" id="stage-kv-list"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="review-loop-box" id="review-loop-box" hidden>
+                  <strong>Ciclo de revisão automática:</strong> quando o gate de qualidade reprova um critério objetivo (como contraste insuficiente, arquivo quebrado ou requisito pendente), o engine devolve a tarefa com o defeito exato e só libera a Entrega após nova medição aprovada.
+                </div>
+
+                <div class="ws-action-bar" style="margin-top: 14px;">
+                  <button class="mini-btn" type="button" id="toggle-review-loop" aria-pressed="false">
+                    Ver ciclo de revisão automática
+                  </button>
+                  <a class="btn btn-secondary btn--sm" href="https://github.com/gutomec/nirvana-os-engine" target="_blank" rel="noopener noreferrer">
+                    Ver o engine no GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: ARQUITETURA (3D Studio Render + Library Explorer + Dark Tile)
+         ==================================================================== -->
+    <section class="section" id="arquitetura">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Arquitetura local-first</span>
+          <h2 class="section-title">
+            Suas equipes fazem o trabalho,<br>
+            <span class="title-muted">não um chatbot genérico.</span>
+          </h2>
+          <p class="lead">
+            O Nirvana Desktop lê diretamente as pastas da sua biblioteca local: empresas com cargos, squads com processos testados e mind-clones em cinco camadas.
+          </p>
+        </div>
+
+        <div class="arch-grid">
+          <!-- Left White Tile: 3D Studio Render + Interactive 3-Layer Explorer -->
+          <div class="bento-tile bento-tile--lg visual-tile" id="arch-visual-tile" data-reveal>
+            <div class="studio-media-frame">
+              <img
+                src="assets/media/architecture-layers.webp"
+                width="1200"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                alt="Três placas arquitetônicas empilhadas em cerâmica branca, alumínio cinza e grafite alinhadas por um pino vertical laranja, representando empresas, squads e mind-clones do Nirvana-OS"
+              >
+            </div>
+
+            <div>
+              <div class="seg-control" role="tablist" aria-label="Camadas da biblioteca local">
+                <button class="seg-btn" type="button" role="tab" aria-selected="true" data-layer-tab="empresas">Empresas</button>
+                <button class="seg-btn" type="button" role="tab" aria-selected="false" data-layer-tab="squads">Squads</button>
+                <button class="seg-btn" type="button" role="tab" aria-selected="false" data-layer-tab="clones">Mind-clones</button>
+              </div>
+
+              <div class="layer-detail-box" style="margin-top: 14px;" aria-live="polite">
+                <span class="mono" id="layer-path" style="color: var(--ds-accent-text); font-weight: 600;">~/businesses/</span>
+                <strong id="layer-title">Empresas — Organizações com cargos e memória própria</strong>
+                <p class="tile-body" id="layer-desc">
+                  Cada empresa carrega seu organograma, cadeiras especializadas e uma crítica de qualidade independente que acompanha entregas entre projetos.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Dark Graphite Contrast Tile: Conversar vs Trabalhar -->
+          <div class="bento-tile bento-tile--lg arch-dark-tile" data-mw-mode="dark" data-reveal data-reveal-delay="80">
+            <div>
+              <span class="tile-kicker">Separação de responsabilidades</span>
+              <h3 class="section-title" style="font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.25rem); margin-bottom: 14px;">
+                Conversar é uma coisa.<br>
+                <span class="title-muted">Trabalhar é outra.</span>
+              </h3>
+              <p class="tile-body" style="margin-bottom: 22px;">
+                Em ferramentas comuns, um pedido mal formulado dispara edições indesejadas no seu projeto. No Nirvana Desktop, alinhamento e execução vivem em planos separados.
+              </p>
+
+              <div class="contrast-compare">
+                <div class="compare-card">
+                  <h4>Na conversa</h4>
+                  <p>Leve, rápida e exploratória. Você tira dúvidas, refina ideias e ajusta requisitos sem alterar arquivos nem iniciar execuções sozinha.</p>
+                </div>
+                <div class="compare-card">
+                  <h4>No trabalho em segundo plano</h4>
+                  <p>Só começa depois do seu clique no briefing. Roda com equipe definida, gera trilha auditável e entrega conferido na pasta do projeto.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="btn-row btn-row--left">
+              <a class="btn btn-primary btn--sm" href="https://squads.sh/pt/packs" target="_blank" rel="noopener noreferrer">
+                Explorar packs em squads.sh
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: 6 INTERACTIVE BENTO TILES (#recursos)
+         ==================================================================== -->
+    <section class="section" id="recursos">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Componentes do espaço de trabalho</span>
+          <h2 class="section-title">
+            Uma janela limpa para tudo<br>
+            <span class="title-muted">o que a execução exige.</span>
+          </h2>
+          <p class="lead">
+            Cada recurso aparece com função clara e controle explícito, mantendo a calma visual mesmo quando várias equipes trabalham ao mesmo tempo.
+          </p>
+        </div>
+
+        <div class="bento-features">
+          <!-- Tile 1 (2x1): Computer control with explicit approval -->
+          <article class="bento-tile feature-tile span-2" data-reveal>
+            <div>
+              <span class="tile-kicker">Controle assistido</span>
+              <h3 class="tile-title">Ele pode usar o seu computador, sempre com o seu OK</h3>
+              <p class="tile-body">
+                Ligue o modo Computador para rodar comandos e editar arquivos do projeto (no Mac, também ver a tela e operar seus apps). A própria janela do Nirvana e os avisos de senha do sistema ficam fora de alcance, e editar ou apagar uma mensagem desfaz alterações por 30 dias.
+              </p>
+            </div>
+
+            <div class="mini-widget">
+              <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; align-items:center;">
+                <span class="mono" style="font-weight:600;">Ação pendente: atualizar site/index.html</span>
+                <span class="flat-tag flat-tag--warn">Aguardando aprovação</span>
+              </div>
+              <div class="perm-actions">
+                <button class="mini-btn" type="button" aria-pressed="false" data-perm-action="once">Permitir uma vez</button>
+                <button class="mini-btn" type="button" aria-pressed="false" data-perm-action="chat">Pelo resto da conversa</button>
+                <button class="mini-btn" type="button" aria-pressed="false" data-perm-action="deny">Bloquear</button>
+              </div>
+              <p class="tile-body" id="perm-feedback" style="font-size: 0.875rem;">
+                Clique em uma opção acima para testar a política de permissão.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tile 2 (1x1): Command palette ⌘K / Ctrl K -->
+          <article class="bento-tile feature-tile" data-reveal data-reveal-delay="50">
+            <div>
+              <span class="tile-kicker">Atalho universal</span>
+              <h3 class="tile-title">Paleta ⌘K e Ctrl K</h3>
+              <p class="tile-body">Salte direto para execuções, arquivos, squads ou bots sem tirar as mãos do teclado.</p>
+            </div>
+            <div class="mini-widget">
+              <div class="cmd-list">
+                <button class="cmd-item" type="button" aria-pressed="true" data-cmd-choice="Abrindo painel Execuções (3 tarefas)">
+                  <span>Execuções ativas</span>
+                  <span class="cmd-kbd">⌘1</span>
+                </button>
+                <button class="cmd-item" type="button" aria-pressed="false" data-cmd-choice="Navegando em ~/squads/ locais">
+                  <span>Biblioteca de squads</span>
+                  <span class="cmd-kbd">⌘2</span>
+                </button>
+                <button class="cmd-item" type="button" aria-pressed="false" data-cmd-choice="Abrindo editor e terminal integrado">
+                  <span>Arquivos e terminal</span>
+                  <span class="cmd-kbd">⌘3</span>
+                </button>
+              </div>
+              <span class="mono" id="cmd-preview-target" style="font-size: 0.78rem; color: var(--ds-accent-text);">
+                Abrindo painel Execuções (3 tarefas)
+              </span>
+            </div>
+          </article>
+
+          <!-- Tile 3 (1x1): Custom Bots -->
+          <article class="bento-tile feature-tile" data-reveal data-reveal-delay="100">
+            <div>
+              <span class="tile-kicker">Especialistas fixos</span>
+              <h3 class="tile-title">Bots só seus</h3>
+              <p class="tile-body">Nome, função e modelo definidos por você. Qualquer trabalho que um bot queira iniciar espera sua aprovação.</p>
+            </div>
+            <div class="mini-widget">
+              <div>
+                <strong id="bot-name" style="display:block; margin-bottom:4px;">Revisor de PR</strong>
+                <p class="tile-body" id="bot-role" style="font-size:0.86rem; margin-bottom:8px;">
+                  Audita diffs, testes e acessibilidade antes do merge.
+                </p>
+                <span class="flat-tag" id="bot-runtime">Claude Code · aguarda OK para executar</span>
+              </div>
+              <button class="mini-btn" type="button" id="bot-next-btn">Ver próximo bot</button>
+            </div>
+          </article>
+
+          <!-- Tile 4 (1x1): Mobile Telegram approvals -->
+          <article class="bento-tile feature-tile" data-reveal>
+            <div>
+              <span class="tile-kicker">Fora da mesa</span>
+              <h3 class="tile-title">Responda pelo celular</h3>
+              <p class="tile-body">Conecte um bot privado do Telegram e receba cada decisão dos seus trabalhos com botões prontos. Só você fala com ele.</p>
+            </div>
+            <div class="mini-widget">
+              <span class="mono" style="font-size:0.78rem; color: var(--ds-text-muted);">Telegram · pergunta da execução</span>
+              <div class="perm-actions">
+                <button class="mini-btn" type="button" aria-pressed="false" data-tg-reply="Aprovar entrega">Aprovar</button>
+                <button class="mini-btn" type="button" aria-pressed="false" data-tg-reply="Usar padrão">Usar padrão</button>
+              </div>
+              <span class="tile-body" id="tg-status" style="font-size:0.84rem;">Toque para simular a resposta mobile.</span>
+            </div>
+          </article>
+
+          <!-- Tile 5 (1x1): Sandboxed Browser -->
+          <article class="bento-tile feature-tile" data-reveal data-reveal-delay="50">
+            <div>
+              <span class="tile-kicker">Navegação transparente</span>
+              <h3 class="tile-title">Navegador próprio isolado</h3>
+              <p class="tile-body">Para você e para a IA, enquanto você acompanha cada clique. Cookies separados do seu navegador pessoal e downloads bloqueados.</p>
+            </div>
+            <div class="mini-widget">
+              <span class="flat-tag flat-tag--success">Cookies isolados</span>
+              <span class="flat-tag">Downloads bloqueados</span>
+              <span class="mono" style="font-size:0.78rem; color: var(--ds-text-muted);">Cada clique visível em tempo real</span>
+            </div>
+          </article>
+
+          <!-- Tile 6 (2x1): LMArena ranking + Flexible Panes -->
+          <article class="bento-tile feature-tile span-2" data-reveal data-reveal-delay="100">
+            <div>
+              <span class="tile-kicker">Comparação e ergonomia</span>
+              <h3 class="tile-title">Modelos com ranking LMArena e painéis arrastáveis</h3>
+              <p class="tile-body">
+                Ao escolher um modelo, a posição dele nos rankings públicos do LMArena aparece ao lado para comparar antes. Organize conversa, editor de arquivos e terminais lado a lado do jeito que você trabalha.
+              </p>
+            </div>
+
+            <div class="mini-widget">
+              <div class="pane-preview">
+                <div class="pane-col">
+                  <strong>Conversa</strong>
+                  <span class="tile-body" style="font-size:0.8rem;">Briefing + decisão</span>
+                </div>
+                <div class="pane-col">
+                  <strong>Editor</strong>
+                  <span class="tile-body" style="font-size:0.8rem;">Diffs locais em tempo real</span>
+                </div>
+                <div class="pane-col">
+                  <strong>Terminal</strong>
+                  <span class="tile-body" style="font-size:0.8rem;">Saída do engine nrv</span>
+                </div>
+              </div>
+              <div class="bar-list" style="margin-top: 6px;">
+                <div class="bar-row">
+                  <div class="bar-meta"><span>Catálogo atualizado via models.dev + LMArena</span><span class="mono">Sob demanda</span></div>
+                  <div class="bar-track" aria-hidden="true"><div class="bar-fill" style="width: 100%;"></div></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: FILTERABLE 10-RUNTIME COMPATIBILITY MATRIX (#runtimes)
+         ==================================================================== -->
+    <section class="section" id="runtimes">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Compatibilidade de runtimes</span>
+          <h2 class="section-title">
+            Funciona com a IA que você<br>
+            <span class="title-muted">já assina no computador.</span>
+          </h2>
+          <p class="lead">
+            O Nirvana Desktop não tem modelos próprios e nunca pede chave de API. Ele detecta seus programas de IA autenticados localmente e nunca troca de runtime sem a sua ordem.
+          </p>
+        </div>
+
+        <div class="runtime-controls" data-reveal>
+          <div class="seg-control" role="tablist" aria-label="Filtrar runtimes suportados">
+            <button class="seg-btn" type="button" role="tab" aria-selected="true" data-runtime-filter="all">Todos os 10 runtimes</button>
+            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-runtime-filter="full">Recursos completos (2)</button>
+            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-runtime-filter="core">Execução e código (8)</button>
+          </div>
+        </div>
+
+        <div class="runtime-grid" data-reveal data-reveal-delay="60">
+          <div class="runtime-card runtime-card--full" data-runtime-tier="full">
+            <div>
+              <span class="flat-tag flat-tag--accent" style="margin-bottom: 10px;">Recursos completos</span>
+              <h3 class="runtime-name">Claude Code</h3>
+            </div>
+            <p class="runtime-desc">Suporta todos os recursos do aplicativo usando a sua própria assinatura conectada no computador.</p>
+          </div>
+
+          <div class="runtime-card runtime-card--full" data-runtime-tier="full">
+            <div>
+              <span class="flat-tag flat-tag--accent" style="margin-bottom: 10px;">Recursos completos</span>
+              <h3 class="runtime-name">Codex</h3>
+            </div>
+            <p class="runtime-desc">Suporta todos os recursos do aplicativo com a sua sessão autenticada localmente.</p>
+          </div>
+
+          <div class="runtime-card" data-runtime-tier="core">
+            <div>
+              <span class="flat-tag" style="margin-bottom: 10px;">Sessão local</span>
+              <h3 class="runtime-name">Antigravity CLI</h3>
+            </div>
+            <p class="runtime-desc">Detectado automaticamente para conversas, bots e execuções na sua conta atual.</p>
+          </div>
+
+          <div class="runtime-card" data-runtime-tier="core">
+            <div>
+              <span class="flat-tag" style="margin-bottom: 10px;">Sessão local</span>
+              <h3 class="runtime-name">Gemini CLI</h3>
+            </div>
+            <p class="runtime-desc">Integrado ao fluxo de briefings e equipes sem precisar copiar chaves de API.</p>
+          </div>
+
+          <div class="runtime-card" data-runtime-tier="core">
+            <div>
+              <span class="flat-tag" style="margin-bottom: 10px;">Sessão local</span>
+              <h3 class="runtime-name">Hermes Agent</h3>
+            </div>
+            <p class="runtime-desc">Disponível para seleção explícita em conversas, bots e execuções.</p>
+          </div>
+
+          <div class="runtime-card" data-runtime-tier="core">
+            <div>
+              <span class="flat-tag" style="margin-bottom: 10px;">Sessão local</span>
+              <h3 class="runtime-name">Grok Build</h3>
+            </div>
+            <p class="runtime-desc">Reconhecido na máquina mantendo total controle sobre qual runtime executa cada tarefa.</p>
+          </div>
+
+          <div class="runtime-card" data-runtime-tier="core">
+            <div>
+              <span class="flat-tag" style="margin-bottom: 10px;">Sessão local</span>
+              <h3 class="runtime-name">Kimi Code</h3>
+            </div>
+            <p class="runtime-desc">Pronto para rodar na sua pasta de projeto com a autenticação já ativa no terminal.</p>
+          </div>
+
+          <div class="runtime-card" data-runtime-tier="core">
+            <div>
+              <span class="flat-tag" style="margin-bottom: 10px;">Sessão local</span>
+              <h3 class="runtime-name">OpenCode</h3>
+            </div>
+            <p class="runtime-desc">Conectado ao espaço de trabalho local sem enviar credenciais para servidores externos.</p>
+          </div>
+
+          <div class="runtime-card" data-runtime-tier="core">
+            <div>
+              <span class="flat-tag" style="margin-bottom: 10px;">Sessão local</span>
+              <h3 class="runtime-name">Qwen Code</h3>
+            </div>
+            <p class="runtime-desc">Suportado para seleção dedicada por conversa, bot ou fluxo do Nirvana-OS.</p>
+          </div>
+
+          <div class="runtime-card" data-runtime-tier="core">
+            <div>
+              <span class="flat-tag" style="margin-bottom: 10px;">Sessão local</span>
+              <h3 class="runtime-name">Pi</h3>
+            </div>
+            <p class="runtime-desc">Detectado no seu ambiente local mantendo o mesmo padrão de briefing e verificação.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: LOCAL-FIRST PRIVACY + NETWORK TRANSPARENCY LEDGER (#privacidade)
+         ==================================================================== -->
+    <section class="section" id="privacidade">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Privacidade verificável</span>
+          <h2 class="section-title">
+            Seu trabalho nunca sai<br>
+            <span class="title-muted">do seu controle.</span>
+          </h2>
+          <p class="lead">
+            Suas conversas, projetos e histórico de reversão de 30 dias ficam em pastas do seu próprio computador. Zero conta obrigatória e transparência total sobre cada uso de rede.
+          </p>
+        </div>
+
+        <div class="privacy-pillars" data-reveal>
+          <div class="bento-tile">
+            <span class="tile-kicker">01 · Sem intermediários</span>
+            <h3 class="tile-title">Sem conta</h3>
+            <p class="tile-body">Não existe cadastro nem servidor próprio do Nirvana Desktop guardando seus arquivos ou conversas.</p>
+          </div>
+          <div class="bento-tile">
+            <span class="tile-kicker">02 · Zero telemetria</span>
+            <h3 class="tile-title">Sem analytics</h3>
+            <p class="tile-body">O aplicativo não conta cliques, não rastreia projetos e não envia relatórios ocultos sobre o que você faz.</p>
+          </div>
+          <div class="bento-tile">
+            <span class="tile-kicker">03 · Credenciais isoladas</span>
+            <h3 class="tile-title">Nunca os seus tokens</h3>
+            <p class="tile-body">O login permanece dentro do próprio programa do runtime. O Nirvana Desktop nunca lê senhas nem tokens.</p>
+          </div>
+        </div>
+
+        <div class="privacy-lower">
+          <div class="bento-tile bento-tile--lg" data-reveal>
+            <div class="studio-media-frame">
+              <img
+                src="assets/media/local-vault.webp"
+                width="1200"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                alt="Bloco arquitetônico monolítico em cerâmica branca e grafite com fenda indicadora laranja sobre fundo branco puro, representando armazenamento local-first e privacidade no computador"
+              >
+            </div>
+            <div style="margin-top: 18px;">
+              <h3 class="tile-title">Reversão local por 30 dias</h3>
+              <p class="tile-body">
+                O app guarda uma cópia local do que uma conversa altera para que você possa desfazer mudanças ao editar ou apagar uma mensagem.
+              </p>
+            </div>
+          </div>
+
+          <div class="bento-tile bento-tile--lg" data-reveal data-reveal-delay="80">
+            <span class="tile-kicker">Auditoria de conexões</span>
+            <h3 class="tile-title">Todas as vezes em que o próprio app usa a rede</h3>
+            <p class="tile-body">
+              Clique em cada item para conferir o gatilho e o destino exato. O que seus runtimes enviam às próprias empresas segue os termos delas, como no terminal.
+            </p>
+
+            <div class="ledger-list">
+              <details class="ledger-item" open>
+                <summary>
+                  <span>GitHub Releases · checagem de versão</span>
+                  <span class="flat-tag">Automático</span>
+                </summary>
+                <div class="ledger-body">
+                  Um minuto após abrir o app e depois a cada seis horas, consulta o GitHub apenas para saber qual é a versão mais nova disponível.
+                </div>
+              </details>
+
+              <details class="ledger-item">
+                <summary>
+                  <span>models.dev e LMArena · catálogo de modelos</span>
+                  <span class="flat-tag">Sob demanda</span>
+                </summary>
+                <div class="ledger-body">
+                  Ocorre apenas quando você clica para atualizar o catálogo de modelos, como downloads simples dos arquivos públicos de referência.
+                </div>
+              </details>
+
+              <details class="ledger-item">
+                <summary>
+                  <span>Telegram · aprovações pelo celular</span>
+                  <span class="flat-tag">Opcional</span>
+                </summary>
+                <div class="ledger-body">
+                  Ativo somente enquanto o seu próprio bot do Telegram estiver conectado, enviando perguntas das suas execuções e recebendo suas respostas.
+                </div>
+              </details>
+
+              <details class="ledger-item">
+                <summary>
+                  <span>Nirvana-OS Engine · instalação e atualizações</span>
+                  <span class="flat-tag">Sob escolha</span>
+                </summary>
+                <div class="ledger-body">
+                  Usado quando você instala o engine pela primeira abertura e uma vez por dia caso ligue as atualizações automáticas do engine.
+                </div>
+              </details>
+
+              <details class="ledger-item">
+                <summary>
+                  <span>Navegador próprio · páginas abertas</span>
+                  <span class="flat-tag">Direto</span>
+                </summary>
+                <div class="ledger-body">
+                  Conecta apenas ao endereço do site que você ou a IA abrirem no navegador isolado, sem compartilhar cookies do seu navegador principal.
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 7: INTERACTIVE OS DOWNLOAD HUB + GITHUB EVALUATION (#baixar)
+         ==================================================================== -->
+    <section class="section" id="baixar">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-offer-line="OS-01">Download gratuito</span> · <span data-offer-line="OS-03">Versão 0.1.9</span>
+          </span>
+          <h2 class="section-title">
+            Escolha seu sistema<br>
+            <span class="title-muted">e avalie no GitHub.</span>
+          </h2>
+          <p class="lead">
+            Instaladores oficiais para <span data-offer-line="OS-02">macOS, Windows e Linux</span> publicados em GitHub Releases. Se o engine do Nirvana-OS (0.19.10+) faltar, o app oferece instalar na primeira abertura sem direitos de administrador.
+          </p>
+        </div>
+
+        <div class="download-controls" data-reveal>
+          <div class="seg-control" role="tablist" aria-label="Selecionar sistema operacional">
+            <button class="seg-btn" type="button" role="tab" aria-selected="true" data-os-tab="macos">macOS (Apple Silicon)</button>
+            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-os-tab="windows">Windows 10 / 11</button>
+            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-os-tab="linux">Linux (x64)</button>
+          </div>
+        </div>
+
+        <div class="download-grid">
+          <!-- Left White Bento Tile: Direct OS Installer + First Launch + Engine CLI -->
+          <div class="bento-tile bento-tile--lg" data-reveal>
+            <!-- macOS panel -->
+            <div class="os-panel" data-os-panel="macos" role="tabpanel">
+              <div class="os-head">
+                <div>
+                  <span class="tile-kicker">macOS · chip Apple (M1 ou mais novo)</span>
+                  <h3 class="tile-title">Nirvana-Desktop-arm64.dmg</h3>
+                </div>
+                <span class="flat-tag mono">~138 MB · v0.1.9</span>
+              </div>
+
+              <div class="btn-row btn-row--left">
+                <a class="btn btn-primary btn--lg" href="https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.9/Nirvana-Desktop-arm64.dmg">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
+                  </svg>
+                  <span>Baixar para macOS (.dmg)</span>
+                </a>
+                <a class="btn btn-dark-secondary btn--sm" href="https://github.com/gutomec/nirvana-desktop/releases/tag/v0.1.9" target="_blank" rel="noopener noreferrer">
+                  Ver notas da v0.1.9
+                </a>
+              </div>
+
+              <div class="install-steps">
+                <h4>Primeira abertura no macOS (app ainda sem assinatura Apple)</h4>
+                <ol>
+                  <li>Arraste o <strong>Nirvana Desktop</strong> do <span class="mono">.dmg</span> para <strong>Aplicativos</strong> e abra. Quando o aviso aparecer, clique em <strong>Concluído</strong> (nunca em Mover para o Lixo).</li>
+                  <li>Abra <strong>Ajustes do Sistema → Privacidade e Segurança</strong>, role até Segurança e clique em <strong>Abrir Mesmo Assim</strong> ao lado do aviso do Nirvana Desktop.</li>
+                  <li>Abra o app novamente e confirme em <strong>Abrir Mesmo Assim</strong>. A partir daí ele abre normalmente.</li>
+                </ol>
+              </div>
+
+              <div class="cli-box">
+                <div class="cli-header">
+                  <span style="font-size:0.875rem; font-weight:600;">Opcional: instalar o engine Nirvana-OS pelo terminal (macOS e Linux)</span>
+                  <button class="mini-btn" type="button" data-copy-cmd="curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash">Copiar comando</button>
+                </div>
+                <code class="cli-code">curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash</code>
+              </div>
+            </div>
+
+            <!-- Windows panel -->
+            <div class="os-panel" data-os-panel="windows" role="tabpanel" hidden>
+              <div class="os-head">
+                <div>
+                  <span class="tile-kicker">Windows 10 e 11 · 64 bits</span>
+                  <h3 class="tile-title">Nirvana-Desktop-Setup.exe</h3>
+                </div>
+                <span class="flat-tag mono">~133 MB · v0.1.9</span>
+              </div>
+
+              <div class="btn-row btn-row--left">
+                <a class="btn btn-primary btn--lg" href="https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.9/Nirvana-Desktop-Setup.exe">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
+                  </svg>
+                  <span>Baixar para Windows (.exe)</span>
+                </a>
+                <a class="btn btn-dark-secondary btn--sm" href="https://github.com/gutomec/nirvana-desktop/releases/tag/v0.1.9" target="_blank" rel="noopener noreferrer">
+                  Ver notas da v0.1.9
+                </a>
+              </div>
+
+              <div class="install-steps">
+                <h4>Primeira abertura no Windows (instalador ainda sem assinatura)</h4>
+                <ol>
+                  <li>Execute o arquivo <strong>Nirvana-Desktop-Setup.exe</strong>.</li>
+                  <li>Quando o Windows informar que protegeu o computador, clique em <strong>Mais informações</strong>.</li>
+                  <li>Em seguida, clique em <strong>Executar assim mesmo</strong> para concluir a instalação.</li>
+                </ol>
+              </div>
+
+              <div class="cli-box">
+                <div class="cli-header">
+                  <span style="font-size:0.875rem; font-weight:600;">Opcional: instalar o engine Nirvana-OS no PowerShell</span>
+                  <button class="mini-btn" type="button" data-copy-cmd="irm https://gutomec.github.io/nirvana-os-engine/install.ps1 | iex">Copiar comando</button>
+                </div>
+                <code class="cli-code">irm https://gutomec.github.io/nirvana-os-engine/install.ps1 | iex</code>
+              </div>
+            </div>
+
+            <!-- Linux panel -->
+            <div class="os-panel" data-os-panel="linux" role="tabpanel" hidden>
+              <div class="os-head">
+                <div>
+                  <span class="tile-kicker">Linux · arquitetura x64</span>
+                  <h3 class="tile-title">Nirvana-Desktop.AppImage</h3>
+                </div>
+                <span class="flat-tag mono">~144 MB · v0.1.9</span>
+              </div>
+
+              <div class="btn-row btn-row--left">
+                <a class="btn btn-primary btn--lg" href="https://github.com/gutomec/nirvana-desktop/releases/download/v0.1.9/Nirvana-Desktop.AppImage">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
+                  </svg>
+                  <span>Baixar para Linux (.AppImage)</span>
+                </a>
+                <a class="btn btn-dark-secondary btn--sm" href="https://github.com/gutomec/nirvana-desktop/releases/tag/v0.1.9" target="_blank" rel="noopener noreferrer">
+                  Ver notas da v0.1.9
+                </a>
+              </div>
+
+              <div class="install-steps">
+                <h4>Primeira abertura no Linux</h4>
+                <ol>
+                  <li>Torne o arquivo executável no terminal com <span class="mono">chmod +x Nirvana*.AppImage</span>.</li>
+                  <li>Abra o arquivo <span class="mono">.AppImage</span> diretamente pelo gerenciador ou terminal.</li>
+                  <li>O aplicativo detecta seu idioma (PT, EN ou ES) e oferece instalar o engine caso falte.</li>
+                </ol>
+              </div>
+
+              <div class="cli-box">
+                <div class="cli-header">
+                  <span style="font-size:0.875rem; font-weight:600;">Opcional: instalar o engine Nirvana-OS pelo terminal</span>
+                  <button class="mini-btn" type="button" data-copy-cmd="curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash">Copiar comando</button>
+                </div>
+                <code class="cli-code">curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash</code>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Dark Graphite Bento Tile: Dedicated GitHub Evaluation Action -->
+          <div class="bento-tile bento-tile--lg github-card" data-mw-mode="dark" data-reveal data-reveal-delay="80">
+            <div>
+              <span class="tile-kicker">Repositório oficial</span>
+              <h3 class="section-title" style="font-size: clamp(1.55rem, 1.15rem + 1.4vw, 2.1rem); margin-bottom: 12px;">
+                Avalie o projeto<br>
+                <span class="title-muted">direto no GitHub.</span>
+              </h3>
+              <p class="tile-body" style="margin-bottom: 22px;">
+                Inspecione o histórico de versões, acompanhe cada lançamento, abra sugestões ou registre sua estrela no repositório oficial do Nirvana Desktop e do engine Nirvana-OS.
+              </p>
+
+              <div class="github-links">
+                <a class="github-row-link" href="https://github.com/gutomec/nirvana-desktop" target="_blank" rel="noopener noreferrer">
+                  <span>Repositório gutomec/nirvana-desktop</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="github-row-link" href="https://github.com/gutomec/nirvana-desktop/releases" target="_blank" rel="noopener noreferrer">
+                  <span>Todas as releases e notas</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="github-row-link" href="https://github.com/gutomec/nirvana-os-engine" target="_blank" rel="noopener noreferrer">
+                  <span>Engine open-source Nirvana-OS</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="github-row-link" href="https://gutomec.github.io/nirvana-os-engine/install.html" target="_blank" rel="noopener noreferrer">
+                  <span>Guia ilustrado de instalação</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <a class="btn btn-primary btn--lg" style="width:100%;" href="https://github.com/gutomec/nirvana-desktop" target="_blank" rel="noopener noreferrer">
+              <span>Avaliar e estrelar no GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 8: FAQ ACCORDION (#faq)
+         ==================================================================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Dúvidas frequentes</span>
+          <h2 class="section-title">
+            Respostas diretas<br>
+            <span class="title-muted">antes de instalar.</span>
+          </h2>
+        </div>
+
+        <div class="bento-tile faq-card" data-reveal>
+          <details class="faq-item" open>
+            <summary>
+              <span>O Nirvana Desktop é gratuito? Preciso pagar outra assinatura de IA?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Sim, o download do aplicativo e o uso do engine Nirvana-OS são gratuitos. O app não vende modelos próprios nem exige chave de API separada: ele roda sobre os runtimes de IA já instalados e conectados na sua conta atual.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Por que o macOS ou o Windows exibem um alerta na primeira abertura?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Os instaladores da versão atual ainda não possuem certificado comercial da Apple ou Microsoft. No macOS, clique em Concluído e libere em Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim. No Windows, clique em Mais informações e depois em Executar assim mesmo.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Preciso instalar o engine do Nirvana-OS antes de baixar o app?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Não é obrigatório. Se o engine (versão 0.19.10 ou mais nova) ainda não estiver no seu computador, o próprio Nirvana Desktop oferece instalá-lo na primeira abertura usando o instalador oficial e sem direitos de administrador.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Qual runtime de IA funciona com todos os recursos do aplicativo?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              O aplicativo detecta dez runtimes locais (Claude Code, Codex, Antigravity CLI, Gemini CLI, Hermes Agent, Grok Build, Kimi Code, OpenCode, Qwen Code e Pi). Hoje, Claude Code e Codex entregam cobertura completa de todos os recursos do app.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Se uma ação alterar arquivos no projeto, consigo desfazer?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Sim. Toda ação que modifica o computador pede sua permissão explícita, e o aplicativo mantém cópias locais por 30 dias para desfazer alterações automaticamente quando você edita ou apaga a mensagem correspondente.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Em quais idiomas o Nirvana Desktop funciona?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              O aplicativo acompanha o idioma do seu computador em português, inglês ou espanhol, e permite trocar a qualquer momento em Configurações → Idioma.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 9: FINAL DECISION BAND (#decisao — never end on FAQ)
+         ==================================================================== -->
+    <section class="section" id="decisao" style="padding-top: 24px;">
+      <div class="container">
+        <div class="bento-tile bento-tile--lg decision-tile" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Pronto para testar no seu computador</span>
+          <h2 class="section-title">
+            Baixe o Nirvana Desktop<br>
+            <span class="title-muted">ou avalie o projeto no GitHub.</span>
+          </h2>
+          <p class="lead" style="margin-bottom: 28px;">
+            Download gratuito da Versão 0.1.9 para macOS, Windows e Linux. Instaladores públicos, histórico de releases e engine abertos para inspeção.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary btn--lg" href="#baixar">Baixar agora (v0.1.9)</a>
+            <a class="btn btn-secondary btn--lg" href="https://github.com/gutomec/nirvana-desktop" target="_blank" rel="noopener noreferrer">Avaliar no GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       SECTION 10: FOOTER (#footer)
+       ====================================================================== -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand-link" href="#topo">
+          <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#1B1B1F"/>
+            <rect x="7" y="7" width="18" height="4.5" rx="2.25" fill="#FFFFFF"/>
+            <rect x="7" y="13.75" width="18" height="4.5" rx="2.25" fill="#DEDEE3"/>
+            <rect x="7" y="20.5" width="11.5" height="4.5" rx="2.25" fill="#C2410C"/>
+          </svg>
+          <span>Nirvana Desktop</span>
+        </a>
+        <p class="footer-legal">
+          Nirvana Desktop e Nirvana-OS são marcas de Luiz Gustavo Vieira Rodrigues. Esta página funciona totalmente offline, sem analytics nem cookies.
+        </p>
+      </div>
+
+      <nav class="footer-links" aria-label="Links oficiais">
+        <a class="footer-link" href="https://github.com/gutomec/nirvana-desktop" target="_blank" rel="noopener noreferrer">Repositório GitHub</a>
+        <a class="footer-link" href="https://github.com/gutomec/nirvana-desktop/releases" target="_blank" rel="noopener noreferrer">Releases v0.1.9</a>
+        <a class="footer-link" href="https://github.com/gutomec/nirvana-os-engine" target="_blank" rel="noopener noreferrer">Engine Nirvana-OS</a>
+        <a class="footer-link" href="https://gutomec.github.io/nirvana-os-engine/install.html" target="_blank" rel="noopener noreferrer">Guia de instalação</a>
+        <a class="footer-link" href="https://squads.sh/pt/packs" target="_blank" rel="noopener noreferrer">Packs em squads.sh</a>
+      </nav>
+
+      <div>
+        <button class="btn btn-dark-secondary btn--sm" id="pause-motion-btn" type="button" aria-pressed="false">
+          Pausar animações
+        </button>
+      </div>
     </div>
-  </figure>
-</section>
+  </footer>
 
-<section class="how band" id="how">
-  <div class="head" data-reveal>
-    <h2>Conversar é uma coisa, trabalhar é outra</h2>
-    <p>A conversa é leve e rápida, e nunca começa um trabalho sozinha. O trabalho roda em segundo plano, com uma equipe inteira, e só começa quando você aperta o botão.</p>
-  </div>
-  <div class="steps-wrap">
-    <span class="track" aria-hidden="true"><span class="track-fill"></span></span>
-    <ol class="steps">
-      <li class="step"><div class="step-text" data-reveal><h3>Converse sobre o pedido</h3><p>Descreva o que você precisa. Seu chefe de gabinete pergunta o que falta, no programa de IA e no modelo que você escolher.</p></div><div class="shot crop" data-reveal style="--x:0.194;--y:0.225;--w:0.418;--h:0.5;--d:1;aspect-ratio:1.3376"><img src="../assets/screens/pt-br/conversation.webp" width="2560" height="1600" alt="O chefe de gabinete faz duas perguntas sobre o resumo do mês e diz que o squad ledger pode fazer o trabalho." loading="lazy" decoding="async"></div></li>
-      <li class="step"><div class="step-text" data-reveal><h3>Leia o briefing e comece</h3><p>A conversa vira um briefing curto, que você pode editar. Escolha quem faz, onde roda e quanto pode gastar. Nada acontece antes desse clique.</p></div><div class="shot" data-reveal style="--d:1"><img src="../assets/screens/pt-br/start-work.webp" width="1344" height="1096" alt="A janela Começar o trabalho: o briefing, o squad que faz, o runtime, o limite de gastos e o modo restrito." loading="lazy" decoding="async"></div></li>
-      <li class="step"><div class="step-text" data-reveal><h3>Responda quando ele perguntar</h3><p>Veja cada etapa e quem está trabalhando. Quando uma decisão é sua, o trabalho pergunta a você, com uma resposta padrão se você estiver ocupado, aqui ou no celular.</p></div><div class="shot crop" data-reveal style="--x:0.632;--y:0.5;--w:0.36;--h:0.3;--d:1;aspect-ratio:1.9200"><img src="../assets/screens/pt-br/run-question.webp" width="2560" height="1600" alt="O painel Execuções: a execução espera uma resposta, e o squad ledger pergunta qual tom o resumo deve ter." loading="lazy" decoding="async"></div></li>
-      <li class="step"><div class="step-text" data-reveal><h3>Abra o resultado</h3><p>Os arquivos chegam à pasta do seu projeto, conferidos com o briefing, com quanto o trabalho custou e cada etapa que ele percorreu.</p></div><div class="shot" data-reveal style="--d:1"><img src="../assets/screens/pt-br/run-delivered.webp" width="926" height="858" alt="Um trabalho entregue: cinco estações percorridas, a resposta dada, o controle de qualidade aprovado e um arquivo entregue, por dois centavos de dólar." loading="lazy" decoding="async"></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="route-band band" aria-labelledby="route-h">
-  <div class="head" data-reveal>
-    <h2 id="route-h">Depois que você aperta Começar o trabalho, toda execução faz o mesmo caminho</h2>
-    <p>Cada etapa fica registrada. O painel Execuções mostra tudo enquanto acontece, e o registro fica com o projeto.</p>
-  </div>
-  <div class="route" id="route">
-    <div class="loop" aria-hidden="true"><span>Revisão, quando a qualidade fica aquém</span></div>
-    <span class="token" aria-hidden="true"></span>
-    <ol class="stations">
-      <li style="--i:0;--at:0.3s"><i class="ping" aria-hidden="true"></i><h3>Briefing</h3><p>O seu briefing, do jeito que você aprovou, vai para o engine com as respostas que você deu.</p></li>
-      <li style="--i:1;--at:1.9s"><i class="ping" aria-hidden="true"></i><h3>Trabalho</h3><p>A empresa ou o squad certo faz o trabalho no seu runtime: pesquisa, escreve, constrói.</p></li>
-      <li style="--i:2;--at:3.7s"><i class="ping" aria-hidden="true"></i><h3>Verificação</h3><p>O engine confere o que foi feito: arquivos que abrem, nenhum segredo vazado, o briefing cumprido.</p></li>
-      <li style="--i:3;--at:5.5s"><i class="ping" aria-hidden="true"></i><h3>Qualidade</h3><p>O controle de qualidade avalia as entregas em relação ao briefing.</p></li>
-      <li style="--i:4;--at:7.3s"><i class="ping" aria-hidden="true"></i><h3>Entrega</h3><p>Os arquivos chegam à pasta outputs do projeto, com um resumo do trabalho.</p></li>
-    </ol>
-    <p class="loop-note">Revisão, quando a qualidade fica aquém.</p>
-  </div>
-</section>
-
-<section class="features band" id="features">
-  <div class="head" data-reveal>
-    <h2>Tudo o que o trabalho precisa, no seu computador</h2>
-    <p>Uma janela para a conversa, suas equipes, seus arquivos e os trabalhos em andamento, organizada do jeito que você trabalha.</p>
-  </div>
-  <article class="panel wide glow" data-reveal>
-    <div class="panel-text">
-      <h3>Ele pode usar o seu computador, com o seu OK</h3>
-      <p>Ligue o Computador e o seu chefe de gabinete roda comandos e muda arquivos no seu projeto. No Mac, ele também vê a tela e usa o mouse e o teclado nos seus apps. Cada ação que muda alguma coisa espera por você: permita uma vez, pelo resto da conversa ou nenhuma.</p>
-      <ul class="ticks"><li>A própria janela do Nirvana Desktop e os avisos do sistema, de senhas e permissões, ficam fora do alcance dele.</li><li>Editar ou apagar uma mensagem também desfaz o que os comandos dela mudaram no projeto.</li></ul>
-    </div>
-    <div class="shot crop" data-reveal style="--x:0.194;--y:0.14;--w:0.428;--h:0.35;--d:1;aspect-ratio:1.9566"><img src="../assets/screens/pt-br/computer-ask.webp" width="2560" height="1600" alt="O chefe de gabinete quer rodar os testes e espera um OK: permitir uma vez, sempre permitir o bun ou negar." loading="lazy" decoding="async"></div>
-  </article>
-  <div class="pair">
-    <article class="panel glow" data-reveal>
-      <div class="shot crop" data-reveal style="--x:0.26;--y:0.13;--w:0.36;--h:0.405;--d:0;aspect-ratio:1.4222"><img src="../assets/screens/pt-br/library.webp" width="2560" height="1600" alt="Uma empresa na biblioteca, com o organograma: um CEO, um redator e um designer." loading="lazy" decoding="async"></div>
-      <div class="panel-text"><h3>Suas equipes fazem o trabalho, não um chatbot só</h3><p>O Nirvana trabalha com a sua biblioteca: empresas, organizações com cargos; squads, equipes com um processo; e mind-clones, jeitos de pensar. Deixe o Nirvana escolher, ou escolha você para cada pedido.</p></div>
-    </article>
-    <article class="panel glow" data-reveal style="--d:1">
-      <div class="shot crop" data-reveal style="--x:0.194;--y:0.14;--w:0.428;--h:0.4815;--d:0;aspect-ratio:1.4222"><img src="../assets/screens/pt-br/bot-chat.webp" width="2560" height="1600" alt="Uma conversa com o Poster Studio, um bot que lista os três tamanhos que faz." loading="lazy" decoding="async"></div>
-      <div class="panel-text"><h3>Bots só seus</h3><p>Dê a um bot um nome, uma função e o modelo em que ele roda. Converse com ele diretamente, ou passe a ele parte do trabalho e acompanhe tudo dentro da conversa. O que um bot quiser começar espera o seu OK.</p></div>
-    </article>
-  </div>
-  <ul class="more">
-    <li data-reveal><h3>Responda pelo celular</h3><p>Conecte um bot do Telegram só seu e cada pergunta dos seus trabalhos chega com um botão para cada opção. Só você fala com ele.</p></li>
-    <li data-reveal style="--d:1"><h3>Um navegador próprio</h3><p>Para você e para a IA, enquanto você vê cada clique. Os cookies ficam separados do seu navegador de sempre, e ele nunca baixa arquivos.</p></li>
-    <li data-reveal style="--d:2"><h3>Arquivos, terminais, painéis</h3><p>Um editor e terminais ao lado da conversa. Arraste qualquer painel para onde quiser e use ⌘K, ou Ctrl K, para ir a um trabalho, um arquivo ou um squad.</p></li>
-    <li data-reveal style="--d:3"><h3>Modelos com ranking</h3><p>Onde você escolhe um modelo, a posição dele nos rankings públicos do LMArena aparece ao lado, para você comparar antes.</p></li>
-  </ul>
-</section>
-
-<section class="runtimes band" aria-labelledby="runtimes-h">
-  <div class="runtimes-text" data-reveal>
-    <h2 id="runtimes-h">Funciona com a IA que você já paga</h2>
-    <p>O Nirvana Desktop não tem modelos próprios e nunca pede uma chave de API. Ele usa os programas de IA do seu computador, conectados com a sua própria conta, então o trabalho conta no plano que você já tem. Ele procura estes:</p>
-  </div>
-  <p class="runtimes-note" data-reveal style="--d:1">O Claude Code e o Codex fazem tudo o que o app oferece. Você escolhe o runtime de cada conversa, de cada bot e de cada trabalho; o Nirvana nunca troca por conta própria.</p>
-  <ul class="names"><li>Claude Code</li><li>Codex</li><li>Antigravity CLI</li><li>Gemini CLI</li><li>Hermes Agent</li><li>Grok Build</li><li>Kimi Code</li><li>OpenCode</li><li>Qwen Code</li><li>Pi</li></ul>
-  <div class="marquee" aria-hidden="true">
-    <div class="row"><div class="track-x"><span>Claude Code</span><span>Codex</span><span>Antigravity CLI</span><span>Gemini CLI</span><span>Hermes Agent</span><span>Claude Code</span><span>Codex</span><span>Antigravity CLI</span><span>Gemini CLI</span><span>Hermes Agent</span></div></div>
-    <div class="row row-back"><div class="track-x"><span>Grok Build</span><span>Kimi Code</span><span>OpenCode</span><span>Qwen Code</span><span>Pi</span><span>Grok Build</span><span>Kimi Code</span><span>OpenCode</span><span>Qwen Code</span><span>Pi</span></div></div>
-  </div>
-</section>
-
-<section class="privacy band" id="privacy">
-  <div class="privacy-text" data-reveal>
-    <h2>Seu trabalho fica no seu computador</h2>
-    <p>Suas conversas, projetos e arquivos ficam em pastas do seu computador. O app guarda uma cópia do que uma conversa muda, para você poder desfazer, por 30 dias.</p>
-    <dl class="nos"><div><dt>Sem conta</dt><dd>Não há cadastro, nem servidor próprio.</dd></div><div><dt>Sem analytics</dt><dd>O app não conta, não rastreia e não relata o que você faz.</dd></div><div><dt>Nunca os seus tokens</dt><dd>O login acontece no próprio programa do runtime. O app nunca lê a senha nem o token dele.</dd></div></dl>
-  </div>
-  <div class="privacy-table" data-reveal style="--d:1">
-    <div class="scroll">
-      <table class="stack">
-        <caption>Todas as vezes em que o próprio app usa a rede</caption>
-        <thead><tr><th scope="col">Quando</th><th scope="col">Onde, e o quê</th></tr></thead>
-        <tbody>
-          <tr><td data-l="Quando">Um minuto depois de abrir, e depois a cada seis horas</td><td data-l="Onde, e o quê">O GitHub, para saber qual é a versão mais nova do app</td></tr>
-          <tr><td data-l="Quando">Quando você atualiza o catálogo de modelos</td><td data-l="Onde, e o quê">O models.dev e os arquivos públicos do LMArena, como downloads simples</td></tr>
-          <tr><td data-l="Quando">Enquanto o celular estiver conectado</td><td data-l="Onde, e o quê">O Telegram, com as perguntas dos seus trabalhos e as suas respostas</td></tr>
-          <tr><td data-l="Quando">Quando você instala o engine, e uma vez por dia se ligou as atualizações dele</td><td data-l="Onde, e o quê">O instalador e as versões do Nirvana-OS</td></tr>
-          <tr><td data-l="Quando">Quando você ou a IA abrem uma página</td><td data-l="Onde, e o quê">Esse site, como em qualquer navegador</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="small">O que os seus runtimes enviam às próprias empresas segue os termos delas, como quando você os usa no terminal.</p>
-  </div>
-</section>
-
-<section class="engine band" aria-labelledby="engine-h">
-  <div class="head" data-reveal>
-    <h2 id="engine-h">Construído sobre o engine do Nirvana-OS</h2>
-    <div class="head-side">
-      <p>O engine faz o trabalho: escolhe a equipe, roda o trabalho, confere o resultado e entrega os arquivos. Ele é gratuito e funciona sozinho no terminal, com o comando <code>nrv</code>, e o trabalho começado por lá também aparece no painel Execuções do app.</p>
-      <p><a class="arrow" href="https://github.com/gutomec/nirvana-os-engine">O engine no GitHub</a></p>
-    </div>
-  </div>
-  <figure class="core" id="core" role="img" aria-label="O que entra no engine e o que sai dele: entram o seu briefing, as suas respostas, a sua biblioteca e o seu runtime; saem os arquivos, um resumo do trabalho e o que o controle de qualidade encontrou.">
-    <canvas class="core-canvas" aria-hidden="true"></canvas>
-    <ul class="core-in" aria-hidden="true"><li style="--c:#b3a9ff">O briefing aprovado</li><li style="--c:#5ee7df">Suas respostas</li><li style="--c:#f5b74f">Suas empresas e squads</li><li style="--c:#ff5b50">Seu runtime e modelo</li></ul>
-    <div class="core-ring" aria-hidden="true"><span>Nirvana-OS</span></div>
-    <ul class="core-out" aria-hidden="true"><li style="--c:#3ddc97">Arquivos em outputs/</li><li style="--c:#5ee7df">Um resumo do trabalho</li><li style="--c:#b3a9ff">O que a qualidade encontrou</li></ul>
-  </figure>
-  <div class="engine-needs" data-reveal>
-    <div>
-      <h3>O que você precisa</h3>
-      <ol class="needs"><li>Um Mac com chip Apple, um PC com Windows 10 ou 11, ou um computador com Linux.</li><li>Um programa de IA conectado. O Claude Code ou o Codex fazem tudo o que o app oferece.</li><li>O engine do Nirvana-OS, versão 0.19.10 ou mais nova. Se ele faltar, o app instala na primeira abertura, sem direitos de administrador.</li></ol>
-    </div>
-    <div class="install">
-      <h3>Para instalar o engine você mesmo</h3>
-      <p class="cmd-label">macOS e Linux</p>
-      <pre><code>curl -fsSL https://gutomec.github.io/nirvana-os-engine/install.sh | bash</code></pre>
-      <p class="cmd-label">Windows, no PowerShell</p>
-      <pre><code>irm https://gutomec.github.io/nirvana-os-engine/install.ps1 | iex</code></pre>
-    </div>
-  </div>
-</section>
-
-<section class="download band" id="download">
-  <div class="head" data-reveal>
-    <h2>Baixe o Nirvana Desktop</h2>
-    <p id="dl-intro">Versão <span class="v">0.1.9</span>. Os instaladores ainda não são assinados, então a primeira abertura pede um clique a mais que o normal.</p>
-  </div>
-  <div class="oses">
-<article class="os" id="get-mac" data-reveal>
-  <h3>macOS</h3>
-  <p class="os-sub">Para Macs com chip Apple (M1 ou mais novo).</p>
-  <a class="btn btn-line" data-dl="mac" href="https://github.com/gutomec/nirvana-desktop/releases/latest/download/Nirvana-Desktop-arm64.dmg">Baixar o .dmg, 138 MB</a>
-  <ol class="first"><li>Arraste o Nirvana Desktop para Aplicativos e abra. Quando o macOS disser que não abriu, clique em <b>Concluído</b>.</li><li>Em Ajustes do Sistema, Privacidade e Segurança, clique em <b>Abrir Mesmo Assim</b> ao lado de “O Nirvana Desktop foi bloqueado” e confirme.</li><li>Abra o app de novo e clique em <b>Abrir Mesmo Assim</b>. Daí em diante ele abre normalmente.</li></ol>
-</article>
-<article class="os" id="get-win" data-reveal style="--d:1">
-  <h3>Windows</h3>
-  <p class="os-sub">Para Windows 10 e 11, 64 bits.</p>
-  <a class="btn btn-line" data-dl="win" href="https://github.com/gutomec/nirvana-desktop/releases/latest/download/Nirvana-Desktop-Setup.exe">Baixar o .exe, 133 MB</a>
-  <ol class="first"><li>Rode o instalador.</li><li>Quando o Windows disser que protegeu o computador, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</li></ol>
-</article>
-<article class="os" id="get-linux" data-reveal style="--d:2">
-  <h3>Linux</h3>
-  <p class="os-sub">Um AppImage para x64.</p>
-  <a class="btn btn-line" data-dl="linux" href="https://github.com/gutomec/nirvana-desktop/releases/latest/download/Nirvana-Desktop.AppImage">Baixar o .AppImage, 144 MB</a>
-  <ol class="first"><li>Torne o arquivo executável:<br><code>chmod +x Nirvana*.AppImage</code></li><li>Abra.</li></ol>
-</article>
-  </div>
-  <p class="all"><a class="arrow" id="dl-all" href="https://github.com/gutomec/nirvana-desktop/releases">Todas as versões, com as notas de cada uma</a></p>
-</section>
-
-<section class="closing band" aria-labelledby="closing-h">
-  <div class="closing-art" id="closing-art" aria-hidden="true">
-    <span class="bubble" style="--x:8%;--s:18px;--d:0s;--t:7s"></span>
-    <span class="bubble" style="--x:22%;--s:10px;--d:2.4s;--t:9s"></span>
-    <span class="bubble" style="--x:78%;--s:14px;--d:1.1s;--t:8s"></span>
-    <span class="bubble" style="--x:88%;--s:9px;--d:3.6s;--t:10s"></span>
-    <span class="bubble" style="--x:14%;--s:8px;--d:5.2s;--t:8.5s"></span>
-    <span class="bubble" style="--x:66%;--s:12px;--d:4.4s;--t:9.5s"></span>
-    <span class="bubble" style="--x:40%;--s:7px;--d:6.1s;--t:7.5s"></span>
-    <span class="bubble" style="--x:94%;--s:16px;--d:6.8s;--t:11s"></span>
-    <img class="closing-mascot" src="../assets/mascot.webp" width="440" height="379" alt="" loading="lazy">
-  </div>
-  <div data-reveal>
-    <h2 id="closing-h">Converse sobre o trabalho. Depois veja ficar pronto.</h2>
-    <p>Download gratuito para macOS, Windows e Linux.</p>
-    <a class="btn magnet" id="get-again" href="#download">Baixar</a>
-  </div>
-</section>
-</main>
-
-<footer class="foot band">
-  <div class="foot-top">
-    <a class="brand" href="../pt-br/"><img src="../assets/icon.png" width="32" height="32" alt=""><span>Nirvana Desktop</span></a>
-    <nav class="foot-links" aria-label="Nirvana">
-      <a href="https://github.com/gutomec/nirvana-desktop/releases">Versões</a>
-      <a href="https://github.com/gutomec/nirvana-os-engine">Engine do Nirvana-OS</a>
-      <a href="https://squads.sh/pt/packs">Packs</a>
-      <a href="../?lang=en" hreflang="en" lang="en">English</a>
-      <a href="../es/" hreflang="es" lang="es">Español</a>
-    </nav>
-  </div>
-  <p class="small">Nirvana Desktop™ e Nirvana-OS™ são marcas de Luiz Gustavo Vieira Rodrigues. © 2026.</p>
-  <p class="small">Esta página não tem analytics nem cookies. Ela pergunta ao GitHub qual é a versão mais nova, como o app faz.</p>
-</footer>
-<button class="pause" id="pause" type="button" data-play="Retomar animações" data-pause="Pausar animações"><span>Pausar animações</span></button>
-<script type="application/json" id="release">{"release":{"version":"0.1.9","page":"https://github.com/gutomec/nirvana-desktop/releases/tag/v0.1.9","mac":{"url":"https://github.com/gutomec/nirvana-desktop/releases/latest/download/Nirvana-Desktop-arm64.dmg","size":145087330,"name":"Nirvana-Desktop-arm64.dmg"},"win":{"url":"https://github.com/gutomec/nirvana-desktop/releases/latest/download/Nirvana-Desktop-Setup.exe","size":139652452,"name":"Nirvana-Desktop-Setup.exe"},"linux":{"url":"https://github.com/gutomec/nirvana-desktop/releases/latest/download/Nirvana-Desktop.AppImage","size":150835080,"name":"Nirvana-Desktop.AppImage"}},"events":[["16:04:31","violet","Thinking",""],["16:04:31","violet","Handing off","ledger"],["16:04:31","teal","Editing files","month-close.html"],["16:04:31","amber","Waiting for you","Which tone should the close summary use?"],["16:04:35","violet","Checking the work",""],["16:04:35","violet","Quality gate",""],["16:04:36","green","Done","the gate passed"]],"text":{"mac":"Baixar para macOS","win":"Baixar para Windows","linux":"Baixar para Linux","any":"Baixar","metaMac":"Versão {version} para Macs com chip Apple, {size}.","metaWin":"Versão {version} para Windows 10 e 11, {size}.","metaLinux":"Versão {version} em AppImage para x64, {size}.","metaAny":"Versão {version} para macOS, Windows e Linux.","intel":"Este Mac parece ter processador Intel. Por enquanto, o app precisa de um chip Apple (M1 ou mais novo).","button":"Baixar o {ext}, {size}"}}</script>
-<script src="../assets/site.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
 </body>
 </html>
