@@ -1,0 +1,21 @@
+{
+  "client_id": "https://gutomec.github.io/nirvana-desktop/oauth/client.json",
+  "client_name": "Nirvana Desktop",
+  "client_uri": "https://gutomec.github.io/nirvana-desktop/",
+  "logo_uri": "https://gutomec.github.io/nirvana-desktop/assets/icon.png",
+  "redirect_uris": [
+    "http://127.0.0.1/callback",
+    "http://127.0.0.1:28457/callback",
+    "http://127.0.0.1:28458/callback",
+    "http://127.0.0.1:28459/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}
