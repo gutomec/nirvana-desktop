@@ -96,9 +96,9 @@ section[id] { scroll-margin-top: 72px; }
 .events-list { list-style: none; margin: 0; padding: 0; display: grid; }
 .events-list li { display: flex; align-items: center; gap: 8px; padding: 5px 0; border-top: 1px solid rgba(255, 255, 255, .06); white-space: nowrap; overflow: hidden; }
 .events-list li.new { animation: slot .6s var(--ease) both; }
-.events-list time { font-family: var(--mono); font-size: 12px; color: #7d84a0; }
+.events-list time { flex: none; font-family: var(--mono); font-size: 12px; color: #7d84a0; }
 .what { overflow: hidden; text-overflow: ellipsis; font-family: var(--mono); font-size: 12px; color: #8b93a7; }
-.chip { display: inline-flex; align-items: center; gap: 5px; padding: 1px 8px; border-radius: 999px; border: 1px solid; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.chip { display: inline-flex; flex: none; align-items: center; gap: 5px; padding: 1px 8px; border-radius: 999px; border: 1px solid; font-size: 12px; font-weight: 600; white-space: nowrap; }
 .chip::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
 .chip-violet { color: #b3a9ff; background: rgba(139, 124, 255, .12); border-color: rgba(139, 124, 255, .35); }
 .chip-teal { color: #5ee7df; background: rgba(94, 231, 223, .1); border-color: rgba(94, 231, 223, .35); }

@@ -5,7 +5,7 @@
 // on frames; each animated property has one writer.
 (() => {
   "use strict";
-  const { release, events, text } = JSON.parse(document.getElementById("release").textContent);
+  const { release, events, states, text } = JSON.parse(document.getElementById("release").textContent);
   const root = document.documentElement;
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
@@ -382,10 +382,10 @@
     return li;
   }
   function setState(i) {
-    const waiting = events[i] && events[i][2] === "Waiting for you";
+    const waiting = events[i] && events[i][1] === "amber";
     const done = i === events.length - 1;
     state.className = `chip ${done ? "chip-green" : "chip-amber"}`;
-    state.textContent = done ? "delivered" : "waiting for you";
+    state.textContent = done ? states.done : states.waiting;
     state.style.opacity = waiting || done ? "1" : "0";
   }
   function replay() {
@@ -394,7 +394,7 @@
     list.prepend(row(events[next]));
     while (list.children.length > 4) list.lastElementChild.remove();
     setState(next);
-    const pause = next === events.length - 1 ? 3600 : events[next][2] === "Waiting for you" ? 2200 : 1250;
+    const pause = next === events.length - 1 ? 3600 : events[next][1] === "amber" ? 2200 : 1250;
     next = (next + 1) % events.length;
     setTimeout(replay, pause);
   }
