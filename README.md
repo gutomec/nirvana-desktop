@@ -27,22 +27,15 @@ The `.zip`, `.blockmap` and `latest*.yml` files are what the app downloads to up
 
 ## If your computer blocks the app
 
-Nirvana Desktop does not carry a paid signature from Apple or for Windows yet, so the system stops it the first time, as it does with any program from the internet it does not know. That warning does not mean a virus was found. Let through only a file you downloaded from this repository's [Releases](https://github.com/gutomec/nirvana-desktop/releases).
+From version 0.1.96 on, the Mac app is signed by its developer and checked by Apple, so macOS lets it open. The Windows installer does not carry a paid signature yet, so Windows stops it the first time, as it does with any program from the internet it does not know. That warning does not mean a virus was found. Let through only a file you downloaded from this repository's [Releases](https://github.com/gutomec/nirvana-desktop/releases).
 
 If the message says the file **contains malware** or **is damaged**, do not open it: delete it and download it again from Releases.
 
 ### macOS
 
-The message is **"Nirvana Desktop" Not Opened**, and says Apple could not verify that it is free of malware.
+Open the `.dmg`, drag Nirvana Desktop to **Applications** and open it. The first time, macOS says it was downloaded from the internet: press **Open**.
 
-1. Drag Nirvana Desktop from the `.dmg` to **Applications** and open it. When the message shows, press **Done**. Do not press **Move to Trash**.
-2. Open **System Settings → Privacy & Security** and scroll down to **Security**. Beside "Nirvana Desktop was blocked to protect your Mac", press **Open Anyway**.
-3. Confirm with your Mac's password or Touch ID. If the message shows once more, press **Open Anyway** in it.
-
-From then on it opens as usual.
-
-- **The Open Anyway button is not there.** It stays for about an hour after the message. Open the app again, then go back to Privacy & Security.
-- **It asked again.** Each `.dmg` you download and install asks once.
+If the message says **"Nirvana Desktop" Not Opened**, the file is from version 0.1.95 or earlier, which Apple had not checked. Press **Done**, download the newest version from Releases and put it in place of the old one. Your conversations and settings stay.
 
 ### Windows
 
@@ -97,22 +90,15 @@ O que ele precisa:
 
 ### Se o computador bloquear o app
 
-O Nirvana Desktop ainda não tem a assinatura paga da Apple nem a do Windows, então o sistema o barra na primeira vez, como faz com qualquer programa da internet que ele não conhece. Esse aviso não quer dizer que um vírus foi encontrado. Libere somente o arquivo que você baixou dos [Releases](https://github.com/gutomec/nirvana-desktop/releases) deste repositório.
+A partir da versão 0.1.96, o app para Mac é assinado por quem o desenvolve e verificado pela Apple, então o macOS deixa abrir. O instalador do Windows ainda não tem a assinatura paga, então o Windows o barra na primeira vez, como faz com qualquer programa da internet que ele não conhece. Esse aviso não quer dizer que um vírus foi encontrado. Libere somente o arquivo que você baixou dos [Releases](https://github.com/gutomec/nirvana-desktop/releases) deste repositório.
 
 Se a mensagem disser que o arquivo **contém malware** ou **está danificado**, não abra: apague e baixe de novo dos Releases.
 
 #### No macOS
 
-A mensagem é **O Item Nirvana Desktop Não Foi Aberto** e diz que a Apple não pôde verificar se ele está livre de malware.
+Abra o `.dmg`, arraste o Nirvana Desktop para **Aplicativos** e abra o app. Na primeira vez, o macOS avisa que ele foi baixado da internet: clique em **Abrir**.
 
-1. Arraste o Nirvana Desktop do `.dmg` para **Aplicativos** e abra. Quando a mensagem aparecer, clique em **OK**. Não clique em **Mover para o Lixo**.
-2. Abra **Ajustes do Sistema → Privacidade e Segurança** e role até **Segurança**. Ao lado de "O app Nirvana Desktop foi bloqueado para proteger o Mac", clique em **Abrir Mesmo Assim**.
-3. Confirme com a senha do Mac ou o Touch ID. Se a mensagem aparecer mais uma vez, clique em **Abrir Mesmo Assim** nela.
-
-Daí em diante ele abre normalmente.
-
-- **O botão Abrir Mesmo Assim não aparece.** Ele fica lá por cerca de uma hora depois da mensagem. Abra o app de novo e volte em Privacidade e Segurança.
-- **Pediu outra vez.** Cada `.dmg` que você baixa e instala pede uma vez.
+Se a mensagem for **O Item Nirvana Desktop Não Foi Aberto**, o arquivo é da versão 0.1.95 ou anterior, que a Apple não tinha verificado. Clique em **OK**, baixe a versão mais nova dos Releases e coloque-a no lugar da antiga. Suas conversas e configurações continuam lá.
 
 #### No Windows
 
@@ -167,22 +153,15 @@ Lo que necesita:
 
 ### Si la computadora bloquea la app
 
-Nirvana Desktop todavía no tiene la firma de pago de Apple ni la de Windows, así que el sistema la detiene la primera vez, como hace con cualquier programa de internet que no conoce. Ese aviso no significa que se haya encontrado un virus. Permite solo el archivo que descargaste de los [Releases](https://github.com/gutomec/nirvana-desktop/releases) de este repositorio.
+Desde la versión 0.1.96, la app para Mac está firmada por quien la desarrolla y verificada por Apple, así que macOS deja abrirla. El instalador de Windows todavía no tiene la firma de pago, así que Windows lo detiene la primera vez, como hace con cualquier programa de internet que no conoce. Ese aviso no significa que se haya encontrado un virus. Permite solo el archivo que descargaste de los [Releases](https://github.com/gutomec/nirvana-desktop/releases) de este repositorio.
 
 Si el mensaje dice que el archivo **contiene software malicioso** o **está dañado**, no lo abras: bórralo y descárgalo de nuevo de los Releases.
 
 #### En macOS
 
-El mensaje es **No se abrió "Nirvana Desktop"** y dice que Apple no pudo verificar que no contenga software malicioso. En España, algunos botones tienen otro nombre, que va entre paréntesis.
+Abre el `.dmg`, arrastra Nirvana Desktop a **Aplicaciones** y abre la app. La primera vez, macOS avisa que se descargó de internet: pulsa **Abrir**.
 
-1. Arrastra Nirvana Desktop del `.dmg` a **Aplicaciones** y ábrela. Cuando aparezca el mensaje, pulsa **Listo** (**Aceptar**). No pulses **Mover al basurero** (**Trasladar a la Papelera**).
-2. Abre **Configuración del Sistema** (**Ajustes del Sistema**) **→ Privacidad y seguridad** y desplázate hasta **Seguridad**. Junto a "Se bloqueó Nirvana Desktop para proteger tu Mac", pulsa **Abrir de todos modos** (**Abrir igualmente**).
-3. Confirma con la contraseña de tu Mac o Touch ID. Si el mensaje aparece una vez más, pulsa ahí el mismo botón.
-
-Desde entonces se abre como siempre.
-
-- **El botón no aparece.** Se queda ahí cerca de una hora después del mensaje. Abre la app de nuevo y vuelve a Privacidad y seguridad.
-- **Lo pidió otra vez.** Cada `.dmg` que descargas e instalas lo pide una vez.
+Si el mensaje es **No se abrió "Nirvana Desktop"**, el archivo es de la versión 0.1.95 o anterior, que Apple no había verificado. Pulsa **Listo** (en España, **Aceptar**), descarga la versión más nueva de los Releases y ponla en lugar de la antigua. Tus conversaciones y tu configuración siguen ahí.
 
 #### En Windows
 
